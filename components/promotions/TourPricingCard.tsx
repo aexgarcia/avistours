@@ -1,8 +1,8 @@
 "use client"
 
 import { useMemo, useState } from "react"
-import { MessageCircle } from "lucide-react"
 import { useLocale, useTranslations } from "next-intl"
+import WhatsAppIcon from "@/components/icons/WhatsAppIcon"
 import WhatsAppLink from "@/components/whatsapp/WhatsAppLink"
 import { formatPrice, getTourDiscount, getTourPricing, type Tour } from "@/data/promotions"
 import { resolveLocale } from "@/i18n/locales"
@@ -17,19 +17,27 @@ export default function TourPricingCard({ tour, number }: TourPricingCardProps) 
     const t = useTranslations("TourPricing")
     const locale = useLocale()
     const { currency } = useCurrency()
-    const defaultPeople = tour.maxPeople ?? 1
+    // Se empieza con 2 personas (lo más común) y no con el máximo del grupo,
+    // para que el mensaje no diga "10 personas" si el cliente no cambia el número.
+    const defaultPeople = Math.min(2, tour.maxPeople ?? 1)
     const [people, setPeople] = useState(defaultPeople)
+    const [date, setDate] = useState("")
+    const today = useMemo(() => {
+        const now = new Date()
+        return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`
+    }, [])
 
     const pricing = useMemo(() => getTourPricing(tour, people), [tour, people])
     const promotion = getTourDiscount(tour, resolveLocale(locale))
 
-    const message = pricing.isGroupPricing
+    const baseMessage = pricing.isGroupPricing
         ? pricing.hasDiscount
                             ? t("messageGroupDiscount", { tour: tour.title, people: pricing.people, originalPrice: formatPrice(pricing.originalTotalPrice), price: formatPrice(pricing.totalPrice) })
             : t("messageGroup", { tour: tour.title, people: pricing.people, price: formatPrice(pricing.totalPrice) })
         : pricing.hasDiscount
             ? t("messageDiscount", { tour: tour.title, people: pricing.people, originalPrice: formatPrice(pricing.originalPerPersonPrice), price: formatPrice(pricing.perPersonPrice) })
             : t("message", { tour: tour.title, people: pricing.people })
+    const message = date ? `${baseMessage} ${t("messageDate", { date: formatTourDate(date, locale) })}` : baseMessage
 
     return (
         <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
@@ -117,6 +125,19 @@ export default function TourPricingCard({ tour, number }: TourPricingCardProps) 
                 </div>
             )}
 
+            <label className="mt-4 block">
+                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500">
+                    {t("date")}
+                </span>
+                <input
+                    type="date"
+                    value={date}
+                    min={today}
+                    onChange={(event) => setDate(event.target.value)}
+                    className="mt-2 h-11 w-full rounded-md border border-slate-200 bg-white px-3 text-sm text-slate-800 outline-none transition focus:border-green-400"
+                />
+            </label>
+
             {/* Aviso de conversión referencial temporalmente oculto. */}
 
             <WhatsAppLink
@@ -124,9 +145,15 @@ export default function TourPricingCard({ tour, number }: TourPricingCardProps) 
                 message={message}
                 className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-md bg-green-500 px-4 py-3 text-sm font-semibold text-white transition hover:bg-green-600"
             >
-                <MessageCircle size={18} aria-hidden="true" />
+                <WhatsAppIcon size={18} />
                 {t("whatsapp")}
             </WhatsAppLink>
         </div>
     )
+}
+
+/** "2026-12-05" → "sábado 5 de diciembre" / "Saturday, December 5". */
+function formatTourDate(value: string, locale: string) {
+    const [year, month, day] = value.split("-").map(Number)
+    return new Intl.DateTimeFormat(locale, { weekday: "long", day: "numeric", month: "long" }).format(new Date(year, month - 1, day))
 }

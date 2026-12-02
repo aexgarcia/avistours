@@ -38,13 +38,15 @@
     "groupTotal": "Total del grupo",
     "equals": "Equivale a",
     "perPersonShort": "por pers.",
+    "date": "Fecha del tour (opcional)",
     "baseRate": "La tarifa base del recorrido es {price}. El valor por persona se calcula según la cantidad seleccionada.",
     "exchangeNotice": "Conversión referencial. Tasa fija: {rate}. El cobro final se realiza en soles.",
     "whatsapp": "Consultar por WhatsApp",
-    "messageGroupDiscount": "Hola AviTours, quiero consultar por el tour {tour} para {people} persona(s). Vi que está en promoción: de {originalPrice} a {price} total.",
-    "messageGroup": "Hola AviTours, quiero consultar por el tour {tour} para {people} persona(s). Entiendo que la tarifa total es {price}.",
-    "messageDiscount": "Hola AviTours, quiero consultar por el tour {tour} para {people} persona(s). Vi que está en promoción: de {originalPrice} a {price} por persona.",
-    "message": "Hola AviTours, quiero consultar por el tour {tour} para {people} persona(s)."
+    "messageGroupDiscount": "Hola Avis Tours, quiero consultar por el tour {tour} para {people} persona(s). Vi que está en promoción: de {originalPrice} a {price} total.",
+    "messageGroup": "Hola Avis Tours, quiero consultar por el tour {tour} para {people} persona(s). Entiendo que la tarifa total es {price}.",
+    "messageDiscount": "Hola Avis Tours, quiero consultar por el tour {tour} para {people} persona(s). Vi que está en promoción: de {originalPrice} a {price} por persona.",
+    "message": "Hola Avis Tours, quiero consultar por el tour {tour} para {people} persona(s).",
+    "messageDate": "Fecha: {date}."
   },
   "Packages": {
     "badge": "Tours Avis Tours",

@@ -2,8 +2,8 @@
 
 import { useState } from "react"
 import type { FormEvent } from "react"
-import { MessageCircle, Send } from "lucide-react"
 import { useTranslations } from "next-intl"
+import WhatsAppIcon from "@/components/icons/WhatsAppIcon"
 import { companyProfile } from "@/data/company"
 import { openWhatsApp } from "@/utils/whatsapp"
 import { trackWhatsAppClick } from "@/utils/analytics"
@@ -38,7 +38,7 @@ export default function ContactWhatsAppForm() {
         <form onSubmit={handleSubmit} className="rounded-lg border border-slate-200 bg-white p-5 shadow-[0_18px_60px_rgba(15,23,42,0.08)] md:p-7">
             <div className="flex items-center gap-3">
                 <div className="flex h-11 w-11 items-center justify-center rounded-md bg-green-50 text-green-600">
-                    <MessageCircle size={22} />
+                    <WhatsAppIcon size={22} />
                 </div>
                 <div>
                     <h2 className="text-xl font-semibold text-slate-900">
@@ -118,8 +118,8 @@ export default function ContactWhatsAppForm() {
                 type="submit"
                 className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-md bg-green-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-600"
             >
+                <WhatsAppIcon size={18} />
                 {t("submit")}
-                <Send size={16} />
             </button>
         </form>
     )

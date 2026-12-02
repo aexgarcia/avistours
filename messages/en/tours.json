@@ -38,13 +38,15 @@
     "groupTotal": "Group total",
     "equals": "Equivalent to",
     "perPersonShort": "per person",
+    "date": "Tour date (optional)",
     "baseRate": "The base rate for this trip is {price}. The price per person is calculated from the selected group size.",
     "exchangeNotice": "Reference conversion. Fixed rate: {rate}. Final payment is made in Peruvian soles.",
     "whatsapp": "Ask on WhatsApp",
-    "messageGroupDiscount": "Hello AviTours, I would like to ask about the {tour} tour for {people} people. I saw the special offer: from {originalPrice} to {price} total.",
-    "messageGroup": "Hello AviTours, I would like to ask about the {tour} tour for {people} people. I understand the total rate is {price}.",
-    "messageDiscount": "Hello AviTours, I would like to ask about the {tour} tour for {people} people. I saw the special offer: from {originalPrice} to {price} per person.",
-    "message": "Hello AviTours, I would like to ask about the {tour} tour for {people} people."
+    "messageGroupDiscount": "Hello Avis Tours, I would like to ask about the {tour} tour for {people} people. I saw the special offer: from {originalPrice} to {price} total.",
+    "messageGroup": "Hello Avis Tours, I would like to ask about the {tour} tour for {people} people. I understand the total rate is {price}.",
+    "messageDiscount": "Hello Avis Tours, I would like to ask about the {tour} tour for {people} people. I saw the special offer: from {originalPrice} to {price} per person.",
+    "message": "Hello Avis Tours, I would like to ask about the {tour} tour for {people} people.",
+    "messageDate": "Date: {date}."
   },
   "Packages": {
     "badge": "Avis Tours experiences",

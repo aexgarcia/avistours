@@ -1,11 +1,12 @@
 import Image from "next/image"
 import type { Metadata } from "next"
 import { getTranslations } from "next-intl/server"
-import { Anchor, Clock, FileText, Mail, MapPin, Phone, ShieldCheck } from "lucide-react"
+import { Anchor, Clock, FileText, Mail, MapPin, ShieldCheck } from "lucide-react"
 import ContactWhatsAppForm from "@/components/contact/ContactWhatsAppForm"
 import PackageGallery from "@/components/gallery/PackageGallery"
 import FaqSection from "@/components/seo/FaqSection"
 import JsonLd from "@/components/seo/JsonLd"
+import WhatsAppIcon from "@/components/icons/WhatsAppIcon"
 import WhatsAppLink from "@/components/whatsapp/WhatsAppLink"
 import { companyProfile } from "@/data/company"
 import { getOrganizationSchema } from "@/data/organization-schema"
@@ -120,7 +121,7 @@ export default async function ContactPage({
     const localizedFaqs = getLocalizedFaqs(resolveLocale(locale), "contact")
     const contactCards = [
         { label: t("meetingPoint"), value: company.address, icon: MapPin },
-        { label: t("whatsapp"), value: company.phone, icon: Phone },
+        { label: t("whatsapp"), value: company.phone, icon: WhatsAppIcon },
         { label: t("email"), value: company.email, icon: Mail },
         { label: t("schedule"), value: topBarT("schedule"), icon: Clock },
     ]
@@ -236,8 +237,9 @@ export default async function ContactPage({
                                 <WhatsAppLink
                                     number={company.whatsapp}
                                     message={t("availabilityMessage")}
-                                    className="mt-4 inline-flex rounded-md bg-green-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-600"
+                                    className="mt-4 inline-flex items-center gap-2 rounded-md bg-green-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-600"
                                 >
+                                    <WhatsAppIcon size={18} />
                                     {t("checkAvailability")}
                                 </WhatsAppLink>
                             </div>

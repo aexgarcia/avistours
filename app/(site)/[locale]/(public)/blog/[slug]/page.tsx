@@ -1,11 +1,12 @@
 import Image from "next/image"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import { ArrowLeft, ArrowRight, CalendarDays, CheckCircle2, Clock, MapPin, MessageCircle, Quote, ShipWheel, UserRound } from "lucide-react"
+import { ArrowLeft, ArrowRight, CalendarDays, CheckCircle2, Clock, MapPin, Quote, ShipWheel, UserRound } from "lucide-react"
 import { getTranslations } from "next-intl/server"
 import { Suspense } from "react"
 import BlogTideChart from "@/components/blog/BlogTideChart"
 import JsonLd from "@/components/seo/JsonLd"
+import WhatsAppIcon from "@/components/icons/WhatsAppIcon"
 import WhatsAppLink from "@/components/whatsapp/WhatsAppLink"
 import { companyProfile } from "@/data/company"
 import { formatPrice, getLocalizedTour, getTourPricing } from "@/data/promotions"
@@ -448,7 +449,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                                             message={whatsappMessage}
                                             className="mt-4 inline-flex items-center gap-2 rounded-md bg-green-500 px-4 py-3 text-sm font-semibold text-white transition hover:bg-green-600"
                                         >
-                                            <MessageCircle size={18} aria-hidden="true" />
+                                            <WhatsAppIcon size={18} />
                                             {t("askWhatsApp")}
                                         </WhatsAppLink>
                                     </div>
@@ -469,7 +470,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                                         message={whatsappMessage}
                                         className="mt-4 inline-flex items-center gap-2 rounded-md bg-green-500 px-4 py-3 text-sm font-semibold text-white transition hover:bg-green-600"
                                     >
-                                        <MessageCircle size={18} aria-hidden="true" />
+                                        <WhatsAppIcon size={18} />
                                         {t("talkWhatsApp")}
                                     </WhatsAppLink>
                                 </section>
