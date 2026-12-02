@@ -93,6 +93,7 @@ export const primaryBlogKeywords: Record<string, string> = {
     "como-llegar-a-puerto-pizarro-desde-tumbes": "¿Dónde queda Puerto Pizarro? Cómo llegar desde Tumbes",
     "que-llevar-a-un-tour-por-los-manglares-de-puerto-pizarro": "Qué llevar a un tour por los manglares de Puerto Pizarro",
     "que-hacer-en-tumbes-en-1-dia": "Qué hacer en Tumbes en 1 día",
+    "tour-manglares-tumbes": "Tour por los manglares de Tumbes",
     "puerto-pizarro-o-mancora": "Puerto Pizarro o Máncora",
 }
 
@@ -217,10 +218,19 @@ export const blogSeoTargets: Record<string, SeoTarget> = {
     },
 
     "que-hacer-en-tumbes-en-1-dia": {
-        intro: "Si tienes solo un día en Tumbes, esta guía te ayuda a ordenar Puerto Pizarro, manglares, playas y comida local sin correr de más.",
-        secondaryKeyword: "visitar Puerto Pizarro en un día",
+        intro: "Si tienes solo un día en Tumbes, esta guía te ayuda a aprovecharlo: manglares de Puerto Pizarro en la mañana, la ciudad en la tarde y otros lugares si te quedas más.",
+        secondaryKeyword: "qué hacer en Tumbes",
         intent: "organizar un itinerario corto en Tumbes",
-        metaDescription: "Qué hacer en Tumbes en un día: organiza un itinerario con Puerto Pizarro, manglares, playas y comida local para aprovechar mejor tu visita.",
+        metaTitle: "Qué hacer en Tumbes en 1 día: Puerto Pizarro y manglares",
+        metaDescription: "Qué hacer en Tumbes en un día: manglares de Puerto Pizarro a 20 min de la ciudad, un plan de mañana a tarde y otros lugares de la región si te quedas más.",
+    },
+
+    "tour-manglares-tumbes": {
+        intro: "Los tours por los manglares de Tumbes salen desde Puerto Pizarro todos los días. Compara las rutas, cuánto dura cada una y cómo reservar.",
+        secondaryKeyword: "tour manglares Tumbes",
+        intent: "elegir y reservar una ruta por los manglares",
+        metaTitle: "Tour por los manglares de Tumbes: rutas y horarios",
+        metaDescription: "Tours en bote por los manglares de Tumbes desde Puerto Pizarro, todos los días de 8:00 a. m. a 5:30 p. m. Compara rutas de 1 a 3 horas y reserva por WhatsApp.",
     },
 
     "puerto-pizarro-o-mancora": {

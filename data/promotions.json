@@ -309,7 +309,7 @@
     "reviews": 3,
     "duration": "1 hora",
     "description": "Una salida accesible para observar aves y navegar por los canales de manglar de Puerto Pizarro.",
-    "features": ["Isla del Amor", "Isla de los Pájaros", "Manglares"],
+    "features": ["Isla de los Pájaros", "Manglares"],
     "featureIcons": {
       "Isla de los Pájaros": "bird",
       "Manglares": "mangrove"

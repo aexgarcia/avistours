@@ -168,7 +168,7 @@ export const englishTourTranslations: TourTranslations = {
     duration: "1 hour",
     description:
       "An accessible outing to watch birds and cruise through Puerto Pizarro's mangrove channels.",
-    features: ["Love Island", "Bird Island", "Mangroves"],
+    features: ["Bird Island", "Mangroves"],
     featureIcons: {
       "Bird Island": "bird",
       Mangroves: "mangrove",

@@ -11,7 +11,7 @@ export const companyProfile = {
     locality: "Puerto Pizarro",
     region: "Tumbes",
     country: "PE",
-    schedule: "Lunes a domingo, 8:00 a.m. - 5:00 p.m.",
+    schedule: "Lunes a domingo, 8:00 a.m. - 5:30 p.m.",
     serviceArea: ["Puerto Pizarro", "Tumbes", "Manglares de Tumbes"],
     social: {
         facebook: "",

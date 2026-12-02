@@ -61,6 +61,102 @@ type BlogConnection = {
 
 export const blogPosts: BlogPost[] = [
     {
+        slug: "tour-manglares-tumbes",
+        title: "Tour por los manglares de Tumbes: rutas, duración y cómo reservar",
+        excerpt:
+            "Compara las rutas en bote por los manglares de Tumbes desde Puerto Pizarro: cuánto dura cada una, qué lugares incluye, horarios de salida y cómo reservar.",
+        category: "Tours",
+        location: "Puerto Pizarro, Tumbes",
+        readTime: "6 min",
+        date: "02 Dic 2026",
+        author: "Equipo Avis Tours",
+        image: "/images-optimized/galeria/galeria16.webp",
+        highlights: [
+            "Salidas todos los días de 8:00 a. m. a 5:30 p. m.",
+            "Rutas de 1 a 3 horas desde el muelle de Puerto Pizarro",
+            "Reserva por WhatsApp y confirma la hora según la marea",
+        ],
+        body: [
+            {
+                type: "paragraph",
+                text: "Los tours por los manglares de Tumbes salen en bote desde el muelle turístico de Puerto Pizarro, a unos 20 minutos de la ciudad. Hay rutas cortas de 1 hora para ver aves y canales, y recorridos de hasta 3 horas que suman islas, el zoocriadero de cocodrilos y la boca del mar. Aquí comparamos cada ruta para que elijas según tu tiempo.",
+            },
+            { type: "heading", text: "Datos rápidos del tour por los manglares" },
+            {
+                type: "list",
+                items: [
+                    "Punto de salida: muelle turístico de Puerto Pizarro.",
+                    "Desde la ciudad de Tumbes: unos 20 minutos en colectivo (S/ 5 por persona).",
+                    "Desde el aeropuerto de Tumbes: unos 10 minutos en taxi (entre S/ 15 y S/ 20).",
+                    "Salidas todos los días, de 8:00 a. m. a 5:30 p. m.",
+                    "Duración: de 1 a 3 horas según la ruta.",
+                    "Grupos de hasta 10 personas por bote.",
+                    "La entrada al zoocriadero de cocodrilos (S/ 3.50 por persona) se paga aparte.",
+                ],
+            },
+            { type: "heading", text: "Rutas por los manglares y cuánto dura cada una" },
+            {
+                type: "paragraph",
+                text: "Todas las rutas navegan por los canales de manglar de Puerto Pizarro. Lo que cambia es cuántas paradas suman y, por eso, cuánto tiempo toman.",
+            },
+            {
+                type: "list",
+                items: [
+                    "Pájaros y manglares (1 hora): canales de manglar y parada para observar aves en la Isla de los Pájaros.",
+                    "Manglares y cocodrilos (1 hora): canales de manglar y visita al zoocriadero de cocodrilos.",
+                    "Isla del Amor, pájaros y manglares (1 a 2 horas): suma el desembarque en la Isla del Amor a la ruta de aves.",
+                    "Isla del Amor, manglares y cocodrilos (2 horas): manglares, zoocriadero y desembarque en la Isla del Amor.",
+                    "Puerto Pizarro completo (2 a 3 horas): Isla del Amor, Isla de los Pájaros, manglares, zoocriadero y la boca del mar.",
+                ],
+            },
+            { type: "link", href: "/packages", text: "Ver todas las rutas con precios y detalles" },
+            {
+                type: "image",
+                src: "/images-optimized/galeria/completo_galeria5.webp",
+                alt: "Raíces de mangle en una isla de Puerto Pizarro con la marea baja, Tumbes",
+                caption: "Con la marea baja se ven las raíces del mangle y las orillas de arena.",
+            },
+            { type: "heading", text: "¿Qué ruta elegir?" },
+            {
+                type: "list",
+                items: [
+                    "Si tienes poco tiempo o te interesan las aves: Pájaros y manglares.",
+                    "Si viajas con niños o quieres ver cocodrilos: Manglares y cocodrilos.",
+                    "Si quieres bajar del bote y caminar por una isla: cualquiera de las rutas con Isla del Amor.",
+                    "Si es tu primera vez en Puerto Pizarro y quieres verlo todo en una salida: Puerto Pizarro completo.",
+                ],
+            },
+            { type: "link", href: "/promociones/pajaros-y-manglares", text: "Ver la ruta corta de pájaros y manglares" },
+            { type: "link", href: "/promociones/puerto-pizarro-completo", text: "Ver el tour completo por Puerto Pizarro" },
+            { type: "heading", text: "Horario de salida y marea" },
+            {
+                type: "paragraph",
+                text: "Salimos todos los días entre las 8:00 a. m. y las 5:30 p. m. Dentro de ese horario, la hora más conveniente depende de la marea: cambia el nivel del agua en los canales y la forma en que se ven las islas y las orillas. Cuando reservas te recomendamos la hora según la marea del día.",
+            },
+            { type: "link", href: "/blog/mareas-en-puerto-pizarro", text: "Revisa la marea de hoy en Puerto Pizarro" },
+            { type: "heading", text: "Cómo reservar tu tour" },
+            {
+                type: "list",
+                items: [
+                    "Escríbenos por WhatsApp con la fecha, el número de personas y la ruta que te interesa.",
+                    "Te confirmamos la hora de salida según la marea y la disponibilidad del día.",
+                    "Llega al muelle turístico de Puerto Pizarro a la hora acordada.",
+                ],
+            },
+            {
+                type: "paragraph",
+                text: "El precio de cada ruta se calcula por grupo: mientras más personas viajan en el bote, menos paga cada una. En la ficha de cada tour puedes elegir el número de viajeros y ver el monto por persona antes de escribirnos.",
+            },
+            { type: "heading", text: "Qué llevar y qué no está incluido" },
+            {
+                type: "paragraph",
+                text: "Lleva protector solar, gorra, agua y una bolsa para proteger el celular. Si tu ruta incluye el zoocriadero, separa S/ 3.50 por persona para la entrada, que no está incluida en el tour.",
+            },
+            { type: "link", href: "/blog/que-llevar-a-un-tour-por-los-manglares-de-puerto-pizarro", text: "Lista completa de qué llevar al tour" },
+            { type: "link", href: "/blog/como-llegar-a-puerto-pizarro-desde-tumbes", text: "Cómo llegar a Puerto Pizarro desde Tumbes o el aeropuerto" },
+        ],
+    },
+    {
         slug: "isla-del-amor-tumbes",
         title: "Isla del Amor en Tumbes: dónde queda y cómo llegar",
         updatedAt: "2026-12-02",
@@ -758,79 +854,95 @@ export const blogPosts: BlogPost[] = [
     {
         slug: "que-hacer-en-tumbes-en-1-dia",
         title: "Qué hacer en Tumbes en 1 día: guía completa con Puerto Pizarro",
+        updatedAt: "2026-12-02",
         excerpt:
-            "Descubre qué hacer en Tumbes en un día, incluyendo playas, manglares y tours en Puerto Pizarro para aprovechar al máximo tu visita.",
+            "Qué hacer en Tumbes si tienes un día: por qué empezar por los manglares de Puerto Pizarro, un plan de mañana a tarde y otros lugares para visitar si te quedas más.",
         category: "Guía",
         location: "Tumbes, Perú",
-        readTime: "8 min",
+        readTime: "7 min",
         date: "15 Abr 2026",
         author: "Equipo Avis Tours",
         image: "/images-optimized/promotions/solo_ida_isla.webp",
         highlights: [
-            "Guía ideal para viajes cortos a Tumbes",
-            "Incluye Puerto Pizarro y manglares",
-            "Perfecto para organizar tu itinerario en un día",
+            "Puerto Pizarro queda a 20 minutos de la ciudad",
+            "Un plan de un día: manglares en la mañana, ciudad en la tarde",
+            "Otros lugares de Tumbes si tienes más días",
         ],
         body: [
             {
                 type: "paragraph",
-                text: "Si tienes poco tiempo y te preguntas qué hacer en Tumbes en 1 día, la clave está en organizar bien tu recorrido. Este destino del norte del Perú combina playas, naturaleza y tours en Puerto Pizarro que puedes disfrutar en una sola jornada.",
+                text: "Si tienes un solo día en Tumbes, lo que más rinde es ir a Puerto Pizarro. Está a unos 20 minutos de la ciudad y a 10 del aeropuerto, y en pocas horas recorres en bote los manglares, ves aves en la Isla de los Pájaros, cocodrilos e islas. Es un paisaje que no encontrarás en las playas del sur, y no necesitas un full day para conocerlo.",
             },
-            {
-                type: "heading",
-                text: "Mañana: visita a Puerto Pizarro",
-            },
-            {
-                type: "paragraph",
-                text: "Empieza el día temprano visitando Puerto Pizarro, uno de los principales atractivos turísticos de Tumbes. Desde aquí podrás realizar un tour por los manglares, recorrer islas y disfrutar de un paseo en lancha.",
-            },
+            { type: "heading", text: "Por qué empezar por Puerto Pizarro" },
             {
                 type: "list",
                 items: [
-                    "Tour por manglares de Tumbes.",
-                    "Visita a la Isla de los Pájaros.",
-                    "Recorrido en lancha por canales naturales.",
-                    "Observación de fauna.",
+                    "Está cerca: unos 20 minutos en colectivo desde Tumbes (S/ 5 por persona) o 10 minutos en taxi desde el aeropuerto (entre S/ 15 y S/ 20).",
+                    "Hay tours en bote todos los días, de 8:00 a. m. a 5:30 p. m.",
+                    "Las rutas duran de 1 a 3 horas, así que te queda tiempo para el resto del día.",
+                    "Es la forma más cercana a la ciudad de recorrer los manglares de Tumbes en bote.",
                 ],
             },
-            {
-                type: "heading",
-                text: "Tarde: playas y gastronomía",
-            },
-            {
-                type: "paragraph",
-                text: "Después del tour en Puerto Pizarro, puedes continuar tu recorrido visitando playas cercanas o disfrutar de la gastronomía local. Tumbes es conocido por sus mariscos frescos y platos típicos del norte.",
-            },
-            {
-                type: "heading",
-                text: "Consejos para aprovechar tu día",
-            },
+            { type: "heading", text: "Plan para un día en Tumbes" },
             {
                 type: "list",
                 items: [
-                    "Empieza temprano para aprovechar mejor el tiempo.",
-                    "Coordina tu tour en Puerto Pizarro con anticipación.",
-                    "Consulta horarios según la marea.",
-                    "Lleva ropa ligera y protector solar.",
+                    "Mañana: viaja a Puerto Pizarro y haz un tour por los manglares. Elige la ruta según tu tiempo y la hora según la marea.",
+                    "Mediodía: almuerza pescados y mariscos en Puerto Pizarro o de vuelta en la ciudad.",
+                    "Tarde: pasea por el centro de Tumbes, la Plaza de Armas y el Paseo de la Concordia con sus murales de mosaico.",
+                    "Si prefieres el atardecer en el agua: deja el tour para la tarde. La última salida es a las 5:30 p. m.",
                 ],
             },
+            { type: "heading", text: "¿Qué tour hacer si tienes poco tiempo?" },
+            {
+                type: "list",
+                items: [
+                    "1 hora: Pájaros y manglares, o Manglares y cocodrilos.",
+                    "1 a 2 horas: Isla del Amor, pájaros y manglares.",
+                    "2 a 3 horas: Puerto Pizarro completo, con islas, aves, cocodrilos y la boca del mar.",
+                ],
+            },
+            { type: "link", href: "/blog/tour-manglares-tumbes", text: "Compara las rutas por los manglares de Tumbes" },
             {
                 type: "image",
-                src: "/images-optimized/galeria/solo_isla_galeria4.webp",
-                alt: "Aves en la Isla de los Pájaros en Puerto Pizarro Tumbes",
-                caption: "La presencia de aves puede variar según la hora del día, la temporada y la marea.",
+                src: "/images-optimized/galeria/galeria12.webp",
+                alt: "Aves volando sobre la bahía de Puerto Pizarro al atardecer, Tumbes",
+                caption: "La bahía de Puerto Pizarro al final de la tarde.",
+            },
+            { type: "heading", text: "Otros lugares de Tumbes si tienes más días" },
+            {
+                type: "paragraph",
+                text: "Si te quedas más de un día, la región tiene más para ver. Nosotros solo organizamos tours en Puerto Pizarro, así que estos lugares los tendrás que coordinar por tu cuenta, pero vale la pena conocerlos:",
             },
             {
-                type: "heading",
-                text: "Reserva tu tour en Puerto Pizarro",
+                type: "list",
+                items: [
+                    "Playas de Zorritos y Punta Sal, al sur de la ciudad por la Panamericana Norte.",
+                    "Santuario Nacional Los Manglares de Tumbes, un área natural protegida hacia la frontera con Ecuador.",
+                    "Parque Nacional Cerros de Amotape, con bosque seco ecuatorial.",
+                    "Máncora, ya en Piura, si buscas ambiente de playa y vida nocturna.",
+                ],
             },
             {
                 type: "paragraph",
-                text: "En AvisTours te ayudamos a organizar tu visita a Tumbes para que aproveches al máximo tu día. Nuestros tours en Puerto Pizarro se adaptan a tu tiempo y condiciones del día.",
+                text: "Aun así, si solo puedes elegir uno, Puerto Pizarro es el que mejor aprovecha un día corto: está pegado a la ciudad y en una mañana ves manglares, islas y fauna.",
             },
+            { type: "link", href: "/blog/puerto-pizarro-o-mancora", text: "¿Puerto Pizarro o Máncora? Compara antes de decidir" },
+            { type: "heading", text: "Consejos para aprovechar tu día" },
+            {
+                type: "list",
+                items: [
+                    "Reserva el tour por WhatsApp con la fecha y el número de personas.",
+                    "Revisa la marea del día para elegir la hora de salida.",
+                    "Si tu ruta incluye cocodrilos, separa S/ 3.50 por persona para la entrada al zoocriadero.",
+                    "Lleva ropa ligera, protector solar, gorra y agua.",
+                ],
+            },
+            { type: "link", href: "/blog/como-llegar-a-puerto-pizarro-desde-tumbes", text: "Cómo llegar a Puerto Pizarro desde Tumbes" },
+            { type: "heading", text: "Reserva tu tour en Puerto Pizarro" },
             {
                 type: "paragraph",
-                text: "Contáctanos por WhatsApp y planifica tu experiencia en los manglares de Tumbes.",
+                text: "En Avis Tours te ayudamos a elegir la ruta y la hora para que tu día en Tumbes rinda. Escríbenos por WhatsApp y te confirmamos la salida según la marea.",
             },
         ],
     },
@@ -1184,6 +1296,7 @@ export const blogPosts: BlogPost[] = [
                 type: "paragraph",
                 text: "La duración depende del recorrido seleccionado. Una ruta enfocada en pocos atractivos requiere menos tiempo que un tour que combina varias islas, manglares, cocodrilos y otros puntos de Puerto Pizarro. Por eso es recomendable elegir el paseo según el tiempo disponible y los lugares que realmente quieres conocer.",
             },
+            { type: "link", href: "/blog/tour-manglares-tumbes", text: "Ver cuánto dura cada ruta por los manglares" },
             {
                 type: "heading",
                 text: "¿Cuál es la mejor hora para visitar los manglares?",
@@ -1241,6 +1354,17 @@ export const blogPosts: BlogPost[] = [
 ]
 
 const blogConnections: Record<string, BlogConnection> = {
+    "tour-manglares-tumbes": {
+        primaryTourSlug: "puerto-pizarro-completo",
+        relatedTourSlugs: ["pajaros-y-manglares", "manglares-y-cocodrilos"],
+        relatedPostSlugs: [
+            "manglares-de-puerto-pizarro",
+            "mareas-en-puerto-pizarro",
+            "que-llevar-a-un-tour-por-los-manglares-de-puerto-pizarro",
+        ],
+        whatsappMessage:
+            "Hola Avis Tours, quiero hacer un tour por los manglares de Tumbes. ¿Qué ruta y horario me recomiendan?",
+    },
     "isla-del-amor-tumbes": {
         primaryTourSlug: "solo-visita-a-la-isla",
         relatedTourSlugs: ["solo-visita-a-la-isla", "puerto-pizarro-completo"],
@@ -1302,9 +1426,9 @@ const blogConnections: Record<string, BlogConnection> = {
         primaryTourSlug: "puerto-pizarro-completo",
         relatedTourSlugs: ["puerto-pizarro-completo", "islas-manglares-cocodrilos"],
         relatedPostSlugs: [
+            "tour-manglares-tumbes",
             "como-llegar-a-puerto-pizarro-desde-tumbes",
-            "que-llevar-a-un-tour-por-los-manglares-de-puerto-pizarro",
-            "ruta-completa-islas-manglares-cocodrilos",
+            "puerto-pizarro-o-mancora",
         ],
         whatsappMessage:
             "Hola Avis Tours, voy a visitar Tumbes por 1 día y quiero ayuda para organizar un tour en Puerto Pizarro.",

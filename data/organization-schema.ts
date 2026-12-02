@@ -44,7 +44,7 @@ export function getOrganizationSchema() {
             "@type": "OpeningHoursSpecification",
             dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
             opens: "08:00",
-            closes: "17:00",
+            closes: "17:30",
         },
         areaServed: companyProfile.serviceArea,
         ...(sameAs.length > 0 ? { sameAs } : {}),

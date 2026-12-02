@@ -6,6 +6,100 @@ export type BlogPostTranslation = Omit<BlogPost, "slug" | "image" | "featured">
 // revisada. Así la versión inglesa nunca presenta contenido español ni una
 // traducción automática a los buscadores o a los visitantes.
 export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation>> = {
+    "tour-manglares-tumbes": {
+        title: "Tumbes mangrove tour: routes, duration and how to book",
+        excerpt:
+            "Compare the boat routes through the Tumbes mangroves from Puerto Pizarro: how long each one takes, which stops it includes, departure times and how to book.",
+        category: "Tours",
+        location: "Puerto Pizarro, Tumbes",
+        readTime: "6 min read",
+        date: "02 Dec 2026",
+        author: "Avis Tours team",
+        highlights: [
+            "Departures every day from 8:00 am to 5:30 pm",
+            "Routes of 1 to 3 hours from the Puerto Pizarro pier",
+            "Book on WhatsApp and confirm the time based on the tide",
+        ],
+        body: [
+            {
+                type: "paragraph",
+                text: "Tumbes mangrove tours leave by boat from the Puerto Pizarro tourist pier, about 20 minutes from the city. There are short 1-hour routes to see birds and channels, and trips of up to 3 hours that add islands, the crocodile breeding centre and the mouth of the sea. Here we compare each route so you can choose based on your time.",
+            },
+            { type: "heading", text: "Mangrove tour at a glance" },
+            {
+                type: "list",
+                items: [
+                    "Departure point: Puerto Pizarro tourist pier.",
+                    "From Tumbes city: about 20 minutes by shared minibus (colectivo, S/ 5 per person).",
+                    "From Tumbes airport: about 10 minutes by taxi (S/ 15 to S/ 20).",
+                    "Departures every day, from 8:00 am to 5:30 pm.",
+                    "Duration: 1 to 3 hours depending on the route.",
+                    "Groups of up to 10 people per boat.",
+                    "Entry to the crocodile breeding centre (S/ 3.50 per person) is paid separately.",
+                ],
+            },
+            { type: "heading", text: "Mangrove routes and how long each one takes" },
+            {
+                type: "paragraph",
+                text: "Every route cruises through the Puerto Pizarro mangrove channels. What changes is how many stops it adds and, therefore, how long it takes.",
+            },
+            {
+                type: "list",
+                items: [
+                    "Birds & Mangroves (1 hour): mangrove channels and a stop to watch birds at Bird Island.",
+                    "Mangroves & Crocodiles (1 hour): mangrove channels and a visit to the crocodile breeding centre.",
+                    "Love Island, Bird Island & Mangroves (1 to 2 hours): adds a landing on Love Island to the bird route.",
+                    "Love Island, Mangroves & Crocodiles (2 hours): mangroves, the breeding centre and a landing on Love Island.",
+                    "Complete Puerto Pizarro Tour (2 to 3 hours): Love Island, Bird Island, mangroves, the breeding centre and the mouth of the sea.",
+                ],
+            },
+            { type: "link", href: "/packages", text: "See every route with prices and details" },
+            {
+                type: "image",
+                src: "/images-optimized/galeria/completo_galeria5.webp",
+                alt: "Mangrove roots on an island in Puerto Pizarro at low tide, Tumbes",
+                caption: "At low tide you can see the mangrove roots and the sandy banks.",
+            },
+            { type: "heading", text: "Which route should you choose?" },
+            {
+                type: "list",
+                items: [
+                    "Short on time or into birds: Birds & Mangroves.",
+                    "Travelling with children or keen to see crocodiles: Mangroves & Crocodiles.",
+                    "Want to get off the boat and walk on an island: any route with Love Island.",
+                    "First time in Puerto Pizarro and want to see it all in one trip: Complete Puerto Pizarro Tour.",
+                ],
+            },
+            { type: "link", href: "/promociones/pajaros-y-manglares", text: "See the short Birds & Mangroves route" },
+            { type: "link", href: "/promociones/puerto-pizarro-completo", text: "See the complete Puerto Pizarro tour" },
+            { type: "heading", text: "Departure times and the tide" },
+            {
+                type: "paragraph",
+                text: "We head out every day between 8:00 am and 5:30 pm. Within those hours, the best time depends on the tide: it changes the water level in the channels and how the islands and banks look. When you book, we recommend a time based on that day’s tide.",
+            },
+            { type: "link", href: "/blog/mareas-en-puerto-pizarro", text: "Check today’s tide in Puerto Pizarro" },
+            { type: "heading", text: "How to book your tour" },
+            {
+                type: "list",
+                items: [
+                    "Message us on WhatsApp with the date, the number of people and the route you like.",
+                    "We confirm the departure time based on the tide and that day’s availability.",
+                    "Arrive at the Puerto Pizarro tourist pier at the agreed time.",
+                ],
+            },
+            {
+                type: "paragraph",
+                text: "Each route is priced per group: the more people in the boat, the less each person pays. On each tour page you can choose the number of travellers and see the amount per person before you message us.",
+            },
+            { type: "heading", text: "What to bring and what is not included" },
+            {
+                type: "paragraph",
+                text: "Bring sunscreen, a cap, water and a bag to protect your phone. If your route includes the breeding centre, set aside S/ 3.50 per person for the entry fee, which is not included in the tour.",
+            },
+            { type: "link", href: "/blog/que-llevar-a-un-tour-por-los-manglares-de-puerto-pizarro", text: "Full list of what to bring on the tour" },
+            { type: "link", href: "/blog/como-llegar-a-puerto-pizarro-desde-tumbes", text: "How to get to Puerto Pizarro from Tumbes or the airport" },
+        ],
+    },
     "isla-del-amor-tumbes": {
         title: "Isla del Amor in Tumbes: location and how to get there",
         updatedAt: "2026-12-02",
@@ -633,64 +727,95 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
     },
     "que-hacer-en-tumbes-en-1-dia": {
         title: "What to do in Tumbes in one day: a complete guide with Puerto Pizarro",
+        updatedAt: "2026-12-02",
         excerpt:
-            "Discover what to do in Tumbes in one day, including beaches, mangroves and Puerto Pizarro tours to make the most of your visit.",
+            "What to do in Tumbes with one day: why to start with the Puerto Pizarro mangroves, a morning-to-afternoon plan and other places to visit if you stay longer.",
         category: "Guide",
         location: "Tumbes, Peru",
-        readTime: "8 min read",
+        readTime: "7 min read",
         date: "15 Apr 2026",
         author: "Avis Tours team",
         highlights: [
-            "An ideal guide for short trips to Tumbes",
-            "Includes Puerto Pizarro and the mangroves",
-            "Perfect for planning a one-day itinerary",
+            "Puerto Pizarro is 20 minutes from the city",
+            "A one-day plan: mangroves in the morning, the city in the afternoon",
+            "Other places in Tumbes if you have more days",
         ],
         body: [
             {
                 type: "paragraph",
-                text: "If you have limited time and are wondering what to do in Tumbes in one day, the key is to organise your route well. This destination in northern Peru combines beaches, nature and Puerto Pizarro tours that you can enjoy in a single day.",
+                text: "If you only have one day in Tumbes, Puerto Pizarro gives you the most for your time. It is about 20 minutes from the city and 10 from the airport, and in a few hours you can cruise the mangroves by boat, watch birds at Bird Island and see crocodiles and islands. It is a landscape you will not find on the beaches further south, and you do not need a full-day trip to see it.",
             },
-            { type: "heading", text: "Morning: visit Puerto Pizarro" },
+            { type: "heading", text: "Why start with Puerto Pizarro" },
+            {
+                type: "list",
+                items: [
+                    "It is close: about 20 minutes by shared minibus (colectivo) from Tumbes (S/ 5 per person) or 10 minutes by taxi from the airport (S/ 15 to S/ 20).",
+                    "Boat tours run every day, from 8:00 am to 5:30 pm.",
+                    "Routes take 1 to 3 hours, so you still have time for the rest of the day.",
+                    "It is the closest place to the city to explore the Tumbes mangroves by boat.",
+                ],
+            },
+            { type: "heading", text: "A one-day plan for Tumbes" },
+            {
+                type: "list",
+                items: [
+                    "Morning: travel to Puerto Pizarro and take a mangrove tour. Choose the route by your time and the departure by the tide.",
+                    "Midday: have fish and seafood in Puerto Pizarro or back in the city.",
+                    "Afternoon: stroll around central Tumbes, the main square (Plaza de Armas) and the Paseo de la Concordia with its mosaic murals.",
+                    "If you prefer sunset on the water: take the tour in the afternoon. The last departure is at 5:30 pm.",
+                ],
+            },
+            { type: "heading", text: "Which tour if you are short on time?" },
+            {
+                type: "list",
+                items: [
+                    "1 hour: Birds & Mangroves, or Mangroves & Crocodiles.",
+                    "1 to 2 hours: Love Island, Bird Island & Mangroves.",
+                    "2 to 3 hours: Complete Puerto Pizarro Tour, with islands, birds, crocodiles and the mouth of the sea.",
+                ],
+            },
+            { type: "link", href: "/blog/tour-manglares-tumbes", text: "Compare the Tumbes mangrove routes" },
+            {
+                type: "image",
+                src: "/images-optimized/galeria/galeria12.webp",
+                alt: "Birds flying over Puerto Pizarro bay at sunset, Tumbes",
+                caption: "Puerto Pizarro bay late in the afternoon.",
+            },
+            { type: "heading", text: "Other places in Tumbes if you have more days" },
             {
                 type: "paragraph",
-                text: "Start your day early with Puerto Pizarro, one of Tumbes’ main attractions. From here, you can take a mangrove tour, visit islands and enjoy a boat trip.",
+                text: "If you stay longer than a day, the region has more to see. We only run tours in Puerto Pizarro, so you will need to arrange these on your own, but they are worth a visit:",
             },
             {
                 type: "list",
                 items: [
-                    "Tumbes mangrove tour.",
-                    "A visit to Bird Island.",
-                    "Boat ride through natural channels.",
-                    "Wildlife watching.",
+                    "The beaches of Zorritos and Punta Sal, south of the city along the Pan-American Highway.",
+                    "Los Manglares de Tumbes National Sanctuary, a protected natural area towards the border with Ecuador.",
+                    "Cerros de Amotape National Park, with equatorial dry forest.",
+                    "Máncora, across the border in Piura, if you want a beach town with nightlife.",
                 ],
             },
-            { type: "heading", text: "Afternoon: beaches and local food" },
             {
                 type: "paragraph",
-                text: "After your Puerto Pizarro tour, you can continue to nearby beaches or enjoy local food. Tumbes is known for fresh seafood and traditional northern Peruvian dishes.",
+                text: "Still, if you can only pick one, Puerto Pizarro makes the most of a short day: it is right next to the city, and in one morning you see mangroves, islands and wildlife.",
             },
+            { type: "link", href: "/blog/puerto-pizarro-o-mancora", text: "Puerto Pizarro or Máncora? Compare before you decide" },
             { type: "heading", text: "Tips to make the most of your day" },
             {
                 type: "list",
                 items: [
-                    "Start early to make better use of your time.",
-                    "Arrange your Puerto Pizarro tour in advance.",
-                    "Check timings according to the tide.",
-                    "Bring light clothing and sunscreen.",
+                    "Book the tour on WhatsApp with your date and number of people.",
+                    "Check the day’s tide to choose your departure time.",
+                    "If your route includes crocodiles, set aside S/ 3.50 per person for the breeding centre entry.",
+                    "Bring light clothing, sunscreen, a cap and water.",
                 ],
             },
-            {
-                type: "image",
-                src: "/images-optimized/galeria/solo_isla_galeria4.webp",
-                alt: "Birds on Bird Island in Puerto Pizarro, Tumbes",
-                caption: "Bird activity can vary with the time of day, season and tide.",
-            },
+            { type: "link", href: "/blog/como-llegar-a-puerto-pizarro-desde-tumbes", text: "How to get to Puerto Pizarro from Tumbes" },
             { type: "heading", text: "Book your Puerto Pizarro tour" },
             {
                 type: "paragraph",
-                text: "At Avis Tours, we help you organise your Tumbes visit so you can make the most of the day. Our Puerto Pizarro tours adapt to your available time and daily conditions.",
+                text: "At Avis Tours we help you choose the route and time so your day in Tumbes counts. Message us on WhatsApp and we will confirm the departure based on the tide.",
             },
-            { type: "paragraph", text: "Contact us on WhatsApp and plan your Tumbes mangrove experience." },
         ],
     },
     "puerto-pizarro-o-mancora": {
@@ -973,6 +1098,7 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
                 type: "paragraph",
                 text: "Duration depends on the route selected. A trip focused on only a few attractions takes less time than a tour combining several islands, mangroves, crocodiles and other Puerto Pizarro stops. Choose based on your available time and the places you really want to see.",
             },
+            { type: "link", href: "/blog/tour-manglares-tumbes", text: "See how long each mangrove route takes" },
             { type: "heading", text: "What is the best time to visit the mangroves?" },
             {
                 type: "paragraph",
