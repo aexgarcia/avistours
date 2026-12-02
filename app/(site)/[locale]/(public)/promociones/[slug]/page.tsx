@@ -14,7 +14,8 @@ import { brandName, getTourMetaDescription, getTourMetaTitle, getTourSearchTerms
 import { Link } from "@/i18n/navigation"
 import { getTranslationLocale, resolveLocale } from "@/i18n/locales"
 import { getLocalizedPath } from "@/i18n/urls"
-import { absoluteUrl, siteConfig } from "@/data/site"
+import { absoluteUrl } from "@/data/site"
+import { organizationReference } from "@/data/organization-schema"
 import { getTourRatingSummaries } from "@/services/testimonials"
 
 type PromotionDetailPageProps = {
@@ -138,11 +139,7 @@ export default async function PromotionDetailPage({ params }: PromotionDetailPag
                             position: index + 1,
                             name: item,
                         })),
-                        provider: {
-                            "@type": "TravelAgency",
-                            name: siteConfig.name,
-                            url: siteConfig.url,
-                        },
+                        provider: organizationReference,
                         offers: {
                             "@type": "Offer",
                             price: pricing.isGroupPricing ? pricing.totalPrice : pricing.perPersonPrice,

@@ -10,7 +10,7 @@ import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
 import FaqSection from "@/components/seo/FaqSection";
 import JsonLd from "@/components/seo/JsonLd";
-import { companyProfile, getCompanySameAs } from "@/data/company";
+import { getOrganizationSchema, organizationId, websiteId } from "@/data/organization-schema";
 import { brandName, homeKeywords, primaryKeywords, siteWideKeywords } from "@/data/seo";
 import { getLocalizedFaqs } from "@/data/faqs";
 import { absoluteUrl, siteConfig } from "@/data/site";
@@ -70,36 +70,20 @@ export default async function HomePage({
     const { locale } = await params
     const faqT = await getTranslations({ locale, namespace: "HomeFaq" })
     const localizedFaqs = getLocalizedFaqs(resolveLocale(locale), "home")
-    const sameAs = getCompanySameAs()
 
     return (
         <>
             <JsonLd
                 data={[
+                    getOrganizationSchema(),
                     {
-                        "@context": "https://schema.org",
-                        "@type": "TravelAgency",
-                        name: siteConfig.name,
-                        legalName: siteConfig.legalName,
-                        url: siteConfig.url,
-                        image: absoluteUrl("/images-optimized/hero/bg_inicio2.webp"),
-                        telephone: siteConfig.phone,
-                        email: siteConfig.email,
-                        address: {
-                            "@type": "PostalAddress",
-                            streetAddress: companyProfile.streetAddress,
-                            addressLocality: companyProfile.locality,
-                            addressRegion: companyProfile.region,
-                            addressCountry: companyProfile.country,
-                        },
-                        areaServed: companyProfile.serviceArea,
-                        sameAs,
-                    },
-                    {
-                        "@context": "https://schema.org",
                         "@type": "WebSite",
+                        "@id": websiteId,
                         name: siteConfig.name,
+                        alternateName: ["Avis Tours Puerto Pizarro", "avistours.com"],
                         url: siteConfig.url,
+                        inLanguage: resolveLocale(locale),
+                        publisher: { "@id": organizationId },
                         potentialAction: {
                             "@type": "SearchAction",
                             target: `${siteConfig.url}/packages?q={search_term_string}`,

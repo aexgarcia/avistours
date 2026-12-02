@@ -7,7 +7,8 @@ import PackageGallery from "@/components/gallery/PackageGallery"
 import FaqSection from "@/components/seo/FaqSection"
 import JsonLd from "@/components/seo/JsonLd"
 import WhatsAppLink from "@/components/whatsapp/WhatsAppLink"
-import { companyProfile, getCompanySameAs } from "@/data/company"
+import { companyProfile } from "@/data/company"
+import { getOrganizationSchema } from "@/data/organization-schema"
 import { tours } from "@/data/promotions"
 import { brandName, contactKeywords, siteWideKeywords } from "@/data/seo"
 import { getLocalizedFaqs } from "@/data/faqs"
@@ -116,7 +117,6 @@ export default async function ContactPage({
     const t = await getTranslations({ locale, namespace: "Contact" })
     const topBarT = await getTranslations({ locale, namespace: "TopBar" })
     const localizedFaqs = getLocalizedFaqs(resolveLocale(locale), "contact")
-    const sameAs = getCompanySameAs()
     const contactCards = [
         { label: t("meetingPoint"), value: company.address, icon: MapPin },
         { label: t("whatsapp"), value: company.phone, icon: Phone },
@@ -128,26 +128,7 @@ export default async function ContactPage({
         <div className="bg-white">
             <JsonLd
                 data={[
-                    {
-                        "@context": "https://schema.org",
-                        "@type": "LocalBusiness",
-                        name: companyProfile.tradeName,
-                        legalName: companyProfile.legalName,
-                        url: siteConfig.url,
-                        image: absoluteUrl("/images-optimized/hero/bg_inicio2.webp"),
-                        telephone: companyProfile.phone,
-                        email: companyProfile.email,
-                        address: {
-                            "@type": "PostalAddress",
-                            streetAddress: companyProfile.streetAddress,
-                            addressLocality: companyProfile.locality,
-                            addressRegion: companyProfile.region,
-                            addressCountry: companyProfile.country,
-                        },
-                        openingHours: "Mo-Su 08:00-17:00",
-                        areaServed: companyProfile.serviceArea,
-                        sameAs,
-                    },
+                    getOrganizationSchema(),
                     {
                         "@context": "https://schema.org",
                         "@type": "FAQPage",

@@ -10,7 +10,8 @@ import { formatPrice, getLocalizedTour, getTourPricing } from "@/data/promotions
 import { Link } from "@/i18n/navigation"
 import { getLocalizedBlogPosts, getBlogPost, getBlogPrimaryTour, getBlogRelatedPosts, getBlogRelatedTours, getBlogWhatsAppMessage, getLocalizedBlogPost, type BlogContentBlock } from "@/data/blogs"
 import { brandName, getBlogMetaDescription, getBlogSearchTerms, getBlogSeoTarget } from "@/data/seo"
-import { absoluteUrl, siteConfig } from "@/data/site"
+import { absoluteUrl } from "@/data/site"
+import { organizationReference } from "@/data/organization-schema"
 import { getBlogPublicationDate } from "@/data/blog-dates"
 import { appLocales, getTranslationLocale, resolveLocale } from "@/i18n/locales"
 import { getLocalizedPath } from "@/i18n/urls"
@@ -260,15 +261,8 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                         datePublished: getBlogPublicationDate(sourcePost!.date),
                         dateModified: post.updatedAt ?? getBlogPublicationDate(sourcePost!.date),
                         inLanguage: activeLocale,
-                        author: {
-                            "@type": "Organization",
-                            name: siteConfig.name,
-                        },
-                        publisher: {
-                            "@type": "Organization",
-                            name: siteConfig.name,
-                            url: siteConfig.url,
-                        },
+                        author: organizationReference,
+                        publisher: organizationReference,
                         mainEntityOfPage: absoluteUrl(localizedPath),
                         about: ["Puerto Pizarro", "Manglares de Tumbes", post.category],
                     },
