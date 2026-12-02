@@ -8,7 +8,7 @@ import SiteSearch from "@/components/search/SiteSearch"
 import FaqSection from "@/components/seo/FaqSection"
 import JsonLd from "@/components/seo/JsonLd"
 import { getLocalizedBlogPosts } from "@/data/blogs"
-import { getLocalizedTours, type Tour } from "@/data/promotions"
+import { getLocalizedTours, tours, type Tour } from "@/data/promotions"
 import { brandName, getBlogSearchTerms, getTourSearchTerms, packagesKeywords, primaryKeywords, siteWideKeywords } from "@/data/seo"
 import { getLocalizedFaqs } from "@/data/faqs"
 import { absoluteUrl, siteConfig } from "@/data/site"
@@ -22,9 +22,11 @@ type PackagesPageProps = {
     searchParams: Promise<{ q?: string | string[] }>
 }
 
+const minTourPrice = Math.min(...tours.map((tour) => tour.price))
+
 const spanishMetadata: Metadata = {
-    title: "Tours en Puerto Pizarro: manglares, precios y reservas",
-    description: `Reserva tours en Puerto Pizarro con ${brandName}: manglares, islas, aves y cocodrilos. Compara precios, rutas y coordina tu salida por WhatsApp.`,
+    title: `Tours en Puerto Pizarro desde S/ ${minTourPrice}: manglares e islas`,
+    description: `Tours en bote desde el muelle de Puerto Pizarro, a 20 min de Tumbes: manglares, islas, aves y cocodrilos desde S/ ${minTourPrice} por persona. Reserva por WhatsApp.`,
     keywords: [...siteWideKeywords, primaryKeywords.packages, ...packagesKeywords],
     alternates: {
         canonical: "/packages",
@@ -54,7 +56,7 @@ export async function generateMetadata({ params }: PackagesPageProps): Promise<M
 
     return {
         title: "Puerto Pizarro Tours: routes, prices and local guidance",
-        description: "Compare Puerto Pizarro tours through mangroves, islands, birds and crocodiles. Review routes, prices and WhatsApp booking.",
+        description: `Boat tours from the Puerto Pizarro pier, 20 minutes from Tumbes: mangroves, islands, birds and crocodiles from PEN ${minTourPrice} per person. Book on WhatsApp.`,
         alternates: {
             canonical: "/en/tours",
         },

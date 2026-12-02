@@ -24,6 +24,7 @@
     "galleryDescription": "Representative images of the experience: cruising, mangroves, islands and the Puerto Pizarro estuary landscapes.",
     "itinerary": "Suggested itinerary",
     "includes": "What's included",
+    "notIncluded": "Not included",
     "recommendations": "Recommendations for a better trip"
   },
   "TourPricing": {
@@ -48,7 +49,7 @@
   "Packages": {
     "badge": "Avis Tours experiences",
     "title": "Puerto Pizarro tours with prices, routes and local guidance",
-    "description": "Find boat trips through mangroves, islands, birdwatching areas, crocodiles and the mouth of the sea. Compare tours, review the details and choose the outing that fits your time and budget.",
+    "description": "Boat trips from the Puerto Pizarro tourist pier, 20 minutes from Tumbes: mangroves, islands, birdwatching areas, crocodiles and the mouth of the sea. Compare routes and prices, and choose the outing that fits your time and budget.",
     "searchPlaceholder": "Search for mangroves, crocodiles, tides or Bird Island",
     "searchResults": "Search results",
     "availableTours": "Available tours",

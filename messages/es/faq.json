@@ -7,8 +7,10 @@
       { "question": "¿Cómo reservar un paseo en Puerto Pizarro?", "answer": "Puedes reservar por WhatsApp o desde la página del operador. Lo ideal es escribir con la fecha tentativa, el número de personas y el tour que te interesa para confirmar la disponibilidad y la marea." }
     ],
     "packages": [
-      { "question": "¿Cuánto cuesta un tour por los manglares de Puerto Pizarro?", "answer": "El precio varía según la ruta y la cantidad de personas. En los tours mostramos el valor base y, cuando corresponde, el cálculo por persona para grupos de hasta 10 viajeros." },
+      { "question": "¿Cuánto cuesta un tour por los manglares de Puerto Pizarro?", "answer": "Depende de la ruta: desde S/ {minPrice} por persona (traslado a la Isla del Amor) hasta S/ {maxPrice} por persona en el tour completo. En cada tour mostramos el precio por persona y la tarifa para grupos de hasta 10 viajeros." },
+      { "question": "¿Desde dónde salen los tours en Puerto Pizarro?", "answer": "Todos los tours salen del muelle turístico de Puerto Pizarro, a unos 20 minutos de la ciudad de Tumbes (colectivo S/ 5) y a 10 minutos del aeropuerto. Si estás en Tumbes no necesitas un full day desde Máncora: llegas al muelle y sales en bote, según la marea." },
       { "question": "¿Qué diferencia hay entre el tour completo y los paseos cortos?", "answer": "El tour completo recorre más paradas, como islas, manglares, cocodrilos y la boca del mar. Los paseos cortos se enfocan en una combinación puntual, por ejemplo, la Isla de los Pájaros y los manglares." },
+      { "question": "¿Qué no incluyen los tours?", "answer": "La entrada al zoocriadero de cocodrilos (S/ 3.50 por persona) no está incluida y se paga allí. Tampoco se incluyen los consumos personales." },
       { "question": "¿Los tours en Puerto Pizarro son aptos para familias?", "answer": "Sí. Muchas rutas son ideales para familias, parejas o grupos pequeños. La mejor opción depende del tiempo disponible, la edad de los viajeros y el tipo de experiencia que buscan." },
       { "question": "¿Se puede reservar el tour por WhatsApp?", "answer": "Sí. Todas las rutas de Avis Tours tienen acceso rápido por WhatsApp para consultar la disponibilidad, los horarios, la marea y la coordinación del punto de encuentro." }
     ],

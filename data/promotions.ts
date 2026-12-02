@@ -38,6 +38,7 @@ export type Tour = {
     activities: string[]
     activityIcons?: Partial<Record<string, TourIcon>>
     includes: string[]
+    notIncluded?: string[]
     recommendations: string[]
     itinerary: string[]
     discount?: string

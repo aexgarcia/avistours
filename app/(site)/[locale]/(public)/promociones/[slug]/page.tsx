@@ -3,14 +3,14 @@ import type { Metadata } from "next"
 import { getTranslations } from "next-intl/server"
 import { notFound } from "next/navigation"
 import type { LucideIcon } from "lucide-react"
-import { ArrowLeft, Binoculars, Bird, Camera, CheckCircle2, Clock, Kayak, Map, MapPin, ShieldCheck, ShipWheel, Star, TreePine, Umbrella, Waves } from "lucide-react"
+import { ArrowLeft, Binoculars, Bird, Camera, CheckCircle2, Clock, Kayak, Map, MapPin, ShieldCheck, ShipWheel, Star, TreePine, Umbrella, Waves, XCircle } from "lucide-react"
 import PackageGallery from "@/components/gallery/PackageGallery"
 import { CrocodileIcon, IslandIcon } from "@/components/icons/TourFeatureIcons"
 import TourPricingCard from "@/components/promotions/TourPricingCard"
 import JsonLd from "@/components/seo/JsonLd"
 import { companyProfile } from "@/data/company"
 import { getLocalizedTour, getTour, getTourDiscount, getTourPricing, tours, type TourIcon } from "@/data/promotions"
-import { brandName, getTourMetaDescription, getTourSearchTerms, getTourSeoTarget } from "@/data/seo"
+import { brandName, getTourMetaDescription, getTourMetaTitle, getTourSearchTerms, getTourSeoTarget } from "@/data/seo"
 import { Link } from "@/i18n/navigation"
 import { getTranslationLocale, resolveLocale } from "@/i18n/locales"
 import { getLocalizedPath } from "@/i18n/urls"
@@ -60,8 +60,7 @@ export async function generateMetadata({ params }: PromotionDetailPageProps): Pr
     const tourPath = getLocalizedPath(activeLocale, "/promociones/[slug]", { slug: tour.slug })
     const isEnglish = getTranslationLocale(activeLocale) === "en"
 
-    const seoTarget = getTourSeoTarget(tour)
-    const metaTitle = isEnglish ? tour.title : seoTarget.primaryKeyword
+    const metaTitle = isEnglish ? tour.title : getTourMetaTitle(tour)
     const metaDescription = isEnglish
         ? `${tour.description} Check the route, duration, price and WhatsApp booking in Puerto Pizarro.`
         : getTourMetaDescription(tour)
@@ -355,6 +354,21 @@ export default async function PromotionDetailPage({ params }: PromotionDetailPag
                                             </div>
                                         ))}
                                     </div>
+                                    {tour.notIncluded && tour.notIncluded.length > 0 && (
+                                        <>
+                                            <h3 className="mt-6 text-base font-semibold text-gray-900">
+                                                {t("notIncluded")}
+                                            </h3>
+                                            <div className="mt-3 space-y-3">
+                                                {tour.notIncluded.map((item) => (
+                                                    <div key={item} className="flex gap-3 text-sm md:text-base text-gray-600">
+                                                        <XCircle size={18} className="text-gray-400 mt-1 shrink-0" />
+                                                        <span>{item}</span>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </>
+                                    )}
                                 </section>
                             </div>
 

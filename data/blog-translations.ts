@@ -8,6 +8,7 @@ export type BlogPostTranslation = Omit<BlogPost, "slug" | "image" | "featured">
 export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation>> = {
     "isla-del-amor-tumbes": {
         title: "Isla del Amor in Tumbes: location and how to get there",
+        updatedAt: "2026-12-02",
         excerpt:
             "Visit Isla del Amor from Puerto Pizarro: how to get there by boat, what to do, how to arrange your return and which tour to choose.",
         category: "Islands",
@@ -25,11 +26,21 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
                 type: "paragraph",
                 text: "Isla del Amor, or Love Island, is in the Puerto Pizarro bay area in Tumbes, northern Peru. You reach it by boat from Puerto Pizarro. Visit it as your main destination or include it in a trip through the mangroves and Bird Island.",
             },
+            { type: "heading", text: "Quick facts for visiting Isla del Amor" },
+            {
+                type: "list",
+                items: [
+                    "You reach it by boat from the Puerto Pizarro tourist pier.",
+                    "Puerto Pizarro is about 20 minutes from Tumbes city (colectivo: S/ 5 per person).",
+                    "From Tumbes airport it is about 10 minutes by taxi (S/ 15 to S/ 20).",
+                    "Boat departures are coordinated around the tide on the day.",
+                ],
+            },
             { type: "heading", text: "How do you get to Isla del Amor?" },
             {
                 type: "list",
                 items: [
-                    "Travel to Puerto Pizarro and confirm the meeting point with your operator.",
+                    "Travel to Puerto Pizarro (about 20 minutes from Tumbes) and confirm the meeting point with your operator.",
                     "Tell the operator how many people are travelling and whether you want to visit only the island or make several stops.",
                     "Agree on the departure time, time on the island and return to the pier.",
                     "Wear a life jacket when boarding. Departures are coordinated around the tide and conditions on the day.",
@@ -403,9 +414,9 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
     },
     "como-llegar-a-puerto-pizarro-desde-tumbes": {
         title: "Where is Puerto Pizarro? Getting there from Tumbes and the airport",
-        updatedAt: "2026-10-05",
+        updatedAt: "2026-12-02",
         excerpt:
-            "Puerto Pizarro is close to Tumbes city in northern Peru. Learn how to get there from Tumbes or the airport and find the tourist pier.",
+            "Puerto Pizarro is about 20 minutes from Tumbes city and 10 minutes from the airport in northern Peru. How to get there by colectivo or taxi, what it costs and where the tourist pier is.",
         category: "Planning",
         location: "Tumbes and Puerto Pizarro",
         readTime: "7 min read",
@@ -419,12 +430,23 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
         body: [
             {
                 type: "paragraph",
-                text: "Puerto Pizarro is close to Tumbes city in northern Peru. It is a tourist area and the starting point for boat trips through the mangroves and islands.",
+                text: "Puerto Pizarro is about 20 minutes from Tumbes city and 10 minutes from the airport in northern Peru. It is a tourist area and the starting point for boat trips through the mangroves and islands.",
+            },
+            { type: "heading", text: "Quick facts for getting to Puerto Pizarro" },
+            {
+                type: "list",
+                items: [
+                    "From central Tumbes: about 20 minutes.",
+                    "Shared taxi (colectivo) from Tumbes: S/ 5 per person.",
+                    "From Tumbes airport: about 10 minutes by taxi, S/ 15 to S/ 20.",
+                    "Tour departure point: the Puerto Pizarro tourist pier.",
+                    "Reference prices as of December 2026; confirm before you get in.",
+                ],
             },
             { type: "heading", text: "Where is Puerto Pizarro?" },
             {
                 type: "paragraph",
-                text: "Puerto Pizarro is a tourist area near Tumbes city in northern Peru. Its tourist pier is where tours depart for the Tumbes mangroves, Bird Island, the crocodile breeding centre and the mouth of the sea.",
+                text: "Puerto Pizarro is a tourist area in the Tumbes region of northern Peru, very close to Tumbes city and its airport. Its tourist pier is where tours depart for the Tumbes mangroves, Bird Island, the crocodile breeding centre and the mouth of the sea.",
             },
             {
                 type: "image",
@@ -435,7 +457,7 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
             { type: "heading", text: "Getting there from central Tumbes" },
             {
                 type: "paragraph",
-                text: "You can travel by taxi or local transport. Ask for the Puerto Pizarro tourist pier and agree on the fare before getting in. If you choose local transport, confirm where to board and where it drops you off: the last part of the journey to your meeting point may require another transfer.",
+                text: "The cheapest option is a colectivo (shared taxi): it costs S/ 5 per person and takes about 20 minutes. You can also take a private taxi; ask for the Puerto Pizarro tourist pier and agree on the fare before getting in. If you take a colectivo, confirm where it drops you off: you may need to walk a short way to your meeting point.",
             },
             {
                 type: "link",
@@ -445,8 +467,8 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
             {
                 type: "list",
                 items: [
-                    "The journey is short from central Tumbes.",
-                    "You can use a taxi or local transport.",
+                    "The trip from central Tumbes takes about 20 minutes.",
+                    "Colectivo: S/ 5 per person. Taxi: agree on the fare before getting in.",
                     "Leave with enough time to avoid delays.",
                     "Locate the tourist pier in advance.",
                 ],
@@ -454,12 +476,12 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
             { type: "heading", text: "Getting there from Tumbes airport" },
             {
                 type: "paragraph",
-                text: "From Tumbes airport, arrange a taxi or transfer to the Puerto Pizarro tourist pier. Share your flight arrival time with the operator and allow time to collect your luggage before setting the boat departure time. The land transfer and boat tour are separate services: confirm whether your booking includes transport or whether you need to arrange it separately.",
+                text: "Tumbes airport is only 10 minutes from Puerto Pizarro. A taxi to the tourist pier costs between S/ 15 and S/ 20. Share your flight arrival time with the operator and allow time to collect your luggage before setting the boat departure time. The land transfer and boat tour are separate services: confirm whether your booking includes transport or whether you need to arrange it separately.",
             },
             { type: "heading", text: "How much does the transfer cost, and how long does it take?" },
             {
                 type: "paragraph",
-                text: "The cost depends on your starting point, vehicle and chosen service. Request a quote for your group and check the estimated travel time on the map on the day of your trip. The land transfer fare is separate from the boat price; also confirm how you will return to Tumbes after the tour.",
+                text: "From central Tumbes, a colectivo costs S/ 5 per person and takes about 20 minutes. From the airport, a taxi costs S/ 15 to S/ 20 and takes about 10 minutes. These are reference prices as of December 2026 and may vary by time of day and group size. The land transfer fare is separate from the boat price; also confirm how you will return to Tumbes after the tour.",
             },
             { type: "heading", text: "What can you visit from Puerto Pizarro?" },
             {
@@ -721,9 +743,9 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
     },
     "zoocriadero-cocodrilos-puerto-pizarro": {
         title: "Puerto Pizarro crocodile breeding centre: visiting guide",
-        updatedAt: "2026-10-05",
+        updatedAt: "2026-12-02",
         excerpt:
-            "Visit the crocodile breeding centre from Puerto Pizarro: how to plan your trip and what to confirm about admission, opening times and tour inclusions.",
+            "Visit the Puerto Pizarro crocodile breeding centre: what you will see, the admission fee (S/ 3.50) and how to combine it with a Tumbes mangrove boat trip.",
         category: "Nature",
         location: "Puerto Pizarro, Tumbes",
         readTime: "7 min read",
@@ -739,20 +761,30 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
                 type: "paragraph",
                 text: "You can visit the crocodile breeding centre on a trip from Puerto Pizarro, in Tumbes. Choose a route that explicitly includes this stop: not every mangrove or island tour visits the centre.",
             },
+            { type: "heading", text: "Quick facts about the crocodile breeding centre" },
+            {
+                type: "list",
+                items: [
+                    "Admission: S/ 3.50 per person (reference price as of December 2026).",
+                    "Admission is not included in tour prices: you pay it separately at the entrance.",
+                    "You reach it by boat from the Puerto Pizarro tourist pier, on routes that include this stop.",
+                    "Puerto Pizarro is about 20 minutes from Tumbes city.",
+                ],
+            },
             { type: "heading", text: "How to plan a visit to the crocodile breeding centre" },
             {
                 type: "list",
                 items: [
                     "Confirm the meeting point in Puerto Pizarro and your boat departure time.",
                     "Check that the itinerary includes the crocodile breeding centre.",
-                    "Ask whether admission is included in the tour price or paid separately.",
+                    "Have the admission fee ready (S/ 3.50 per person); it is not included in the tour.",
                     "Check opening times for your visit date and how long the stop lasts.",
                 ],
             },
-            { type: "heading", text: "Admission and opening times: what to confirm before booking" },
+            { type: "heading", text: "How much is admission to the crocodile breeding centre?" },
             {
                 type: "paragraph",
-                text: "The boat fare and admission to the breeding centre may be separate charges. Before paying, ask for the total for your group, confirm any extra charges and check the conditions for children. Avis Tours' business hours are not the breeding centre's opening times; confirm access for the day of your visit.",
+                text: "Admission to the breeding centre costs S/ 3.50 per person and is paid separately: it is not included in the boat tour price. To work out your group's total, add the tour price plus each person's admission. Avis Tours' business hours are not the breeding centre's opening times; confirm access for the day of your visit.",
             },
             {
                 type: "link",
@@ -767,7 +799,7 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
             { type: "heading", text: "What is the Puerto Pizarro crocodile breeding centre?" },
             {
                 type: "paragraph",
-                text: "It is a crocodile-focused site that can be visited on certain Puerto Pizarro tourist routes. It lets you see these animals up close and adds a different experience to the classic Tumbes mangrove boat trip.",
+                text: "It is Puerto Pizarro's crocodile breeding centre, also known as the La Tuna Carranza Aquaculture Centre. It breeds the Tumbes crocodile (American crocodile), an endangered species in Peru, and can be visited on certain Puerto Pizarro tourist routes. It lets you see these animals up close and adds a different experience to the classic Tumbes mangrove boat trip.",
             },
             { type: "heading", text: "What can you see during the visit?" },
             {

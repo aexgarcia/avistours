@@ -59,6 +59,7 @@ export const blogPosts: BlogPost[] = [
     {
         slug: "isla-del-amor-tumbes",
         title: "Isla del Amor en Tumbes: dónde queda y cómo llegar",
+        updatedAt: "2026-12-02",
         excerpt:
             "Visita la Isla del Amor desde Puerto Pizarro: cómo llegar en bote, qué hacer, cómo coordinar el regreso y qué tour elegir.",
         category: "Islas",
@@ -77,11 +78,21 @@ export const blogPosts: BlogPost[] = [
                 type: "paragraph",
                 text: "La Isla del Amor está en el entorno de la bahía de Puerto Pizarro, en Tumbes, al norte del Perú. Se llega en bote desde Puerto Pizarro. Puedes visitarla como destino principal o incluirla en un paseo por los manglares y la Isla de los Pájaros.",
             },
+            { type: "heading", text: "Datos rápidos para visitar la Isla del Amor" },
+            {
+                type: "list",
+                items: [
+                    "Se llega en bote desde el muelle turístico de Puerto Pizarro.",
+                    "Puerto Pizarro queda a unos 20 minutos de la ciudad de Tumbes (colectivo: S/ 5 por persona).",
+                    "Desde el aeropuerto de Tumbes son unos 10 minutos en taxi (entre S/ 15 y S/ 20).",
+                    "La salida del bote se coordina según la marea del día.",
+                ],
+            },
             { type: "heading", text: "¿Cómo llegar a la Isla del Amor?" },
             {
                 type: "list",
                 items: [
-                    "Llega a Puerto Pizarro y confirma el punto de encuentro con el operador.",
+                    "Llega a Puerto Pizarro (unos 20 minutos desde Tumbes) y confirma el punto de encuentro con el operador.",
                     "Indica cuántas personas viajan y si quieres visitar solo la isla o hacer varias paradas.",
                     "Acuerda el horario de salida, el tiempo en la isla y el regreso al muelle.",
                     "Embarca con chaleco salvavidas. La salida se coordina según la marea y las condiciones del día.",
@@ -484,9 +495,9 @@ export const blogPosts: BlogPost[] = [
     {
         slug: "como-llegar-a-puerto-pizarro-desde-tumbes",
         title: "¿Dónde queda Puerto Pizarro? Cómo llegar desde Tumbes y el aeropuerto",
-        updatedAt: "2026-10-05",
+        updatedAt: "2026-12-02",
         excerpt:
-            "Puerto Pizarro queda cerca de la ciudad de Tumbes, en el norte del Perú. Conoce cómo llegar desde Tumbes o el aeropuerto y cómo ubicar el muelle turístico.",
+            "Puerto Pizarro queda a unos 20 minutos de la ciudad de Tumbes y a 10 minutos del aeropuerto, en el norte del Perú. Cómo llegar en colectivo o taxi, cuánto cuesta y dónde está el muelle turístico.",
         category: "Planificación",
         location: "Tumbes y Puerto Pizarro",
         readTime: "7 min",
@@ -501,7 +512,21 @@ export const blogPosts: BlogPost[] = [
         body: [
             {
                 type: "paragraph",
-                text: "Puerto Pizarro queda cerca de la ciudad de Tumbes, en el norte del Perú. Es una zona turística y el punto de partida para recorrer los manglares, las islas y realizar paseos en lancha.",
+                text: "Puerto Pizarro queda a unos 20 minutos de la ciudad de Tumbes y a 10 minutos del aeropuerto, en el norte del Perú. Es una zona turística y el punto de partida para recorrer los manglares, las islas y realizar paseos en lancha.",
+            },
+            {
+                type: "heading",
+                text: "Datos rápidos para llegar a Puerto Pizarro",
+            },
+            {
+                type: "list",
+                items: [
+                    "Desde el centro de Tumbes: unos 20 minutos.",
+                    "En colectivo desde Tumbes: S/ 5 por persona.",
+                    "Desde el aeropuerto de Tumbes: unos 10 minutos en taxi, entre S/ 15 y S/ 20.",
+                    "Punto de salida de los tours: el muelle turístico de Puerto Pizarro.",
+                    "Precios referenciales a diciembre de 2026; confírmalos antes de subir.",
+                ],
             },
             {
                 type: "heading",
@@ -509,7 +534,7 @@ export const blogPosts: BlogPost[] = [
             },
             {
                 type: "paragraph",
-                text: "Puerto Pizarro es una zona turística cercana a la ciudad de Tumbes, en el norte del Perú. Allí se encuentra el muelle turístico desde donde parten los tours hacia los manglares de Tumbes, la Isla de los Pájaros, el zoocriadero de cocodrilos y la boca del mar.",
+                text: "Puerto Pizarro es una zona turística de la región Tumbes, en el norte del Perú, muy cerca de la ciudad de Tumbes y de su aeropuerto. Allí se encuentra el muelle turístico desde donde parten los tours hacia los manglares de Tumbes, la Isla de los Pájaros, el zoocriadero de cocodrilos y la boca del mar.",
             },
             {
                 type: "image",
@@ -523,7 +548,7 @@ export const blogPosts: BlogPost[] = [
             },
             {
                 type: "paragraph",
-                text: "Puedes llegar en taxi o transporte local. Indica como destino el muelle turístico de Puerto Pizarro y acuerda el costo del traslado antes de subir. Si eliges transporte local, confirma dónde se toma y dónde te deja: la última parte hasta el punto de encuentro puede requerir un traslado adicional.",
+                text: "La forma más económica es el colectivo: cuesta S/ 5 por persona y el trayecto dura unos 20 minutos. También puedes tomar un taxi; indica como destino el muelle turístico de Puerto Pizarro y acuerda el costo antes de subir. Si vas en colectivo, confirma dónde te deja: la última parte hasta el punto de encuentro puede requerir caminar un poco.",
             },
             {
                 type: "link",
@@ -533,8 +558,8 @@ export const blogPosts: BlogPost[] = [
             {
                 type: "list",
                 items: [
-                    "El trayecto es corto desde el centro de Tumbes.",
-                    "Puedes usar taxi o transporte local.",
+                    "El trayecto desde el centro de Tumbes dura unos 20 minutos.",
+                    "Colectivo: S/ 5 por persona. Taxi: acuerda el precio antes de subir.",
                     "Se recomienda salir con tiempo para evitar retrasos.",
                     "Ubica previamente el muelle turístico.",
                 ],
@@ -545,12 +570,12 @@ export const blogPosts: BlogPost[] = [
             },
             {
                 type: "paragraph",
-                text: "Desde el aeropuerto de Tumbes puedes coordinar un taxi o traslado al muelle turístico de Puerto Pizarro. Comparte con el operador la hora de llegada del vuelo y considera la recogida del equipaje antes de fijar la salida del bote. El traslado terrestre y el tour son servicios distintos: confirma si tu reserva incluye transporte o si debes contratarlo por separado.",
+                text: "El aeropuerto de Tumbes está a solo 10 minutos de Puerto Pizarro. Un taxi hasta el muelle turístico cuesta entre S/ 15 y S/ 20. Comparte con el operador la hora de llegada del vuelo y considera la recogida del equipaje antes de fijar la salida del bote. El traslado terrestre y el tour son servicios distintos: confirma si tu reserva incluye transporte o si debes contratarlo por separado.",
             },
             { type: "heading", text: "¿Cuánto cuesta el traslado y cuánto tarda?" },
             {
                 type: "paragraph",
-                text: "El costo depende del punto de salida, el vehículo y el servicio contratado. Solicita una cotización para tu grupo y consulta el tiempo estimado en el mapa el día de tu viaje. No confundas el precio del transporte terrestre con el del bote; confirma también cómo regresarás a Tumbes después del paseo.",
+                text: "Desde el centro de Tumbes, el colectivo cuesta S/ 5 por persona y tarda unos 20 minutos. Desde el aeropuerto, el taxi cuesta entre S/ 15 y S/ 20 y tarda unos 10 minutos. Son precios referenciales a diciembre de 2026: pueden variar según la hora y el tamaño del grupo. No confundas el precio del transporte terrestre con el del bote; confirma también cómo regresarás a Tumbes después del paseo.",
             },
             { type: "heading", text: "¿Qué puedes visitar desde Puerto Pizarro?" },
             {
@@ -879,9 +904,9 @@ export const blogPosts: BlogPost[] = [
     {
         slug: "zoocriadero-cocodrilos-puerto-pizarro",
         title: "Zoocriadero de cocodrilos en Puerto Pizarro: visita",
-        updatedAt: "2026-10-05",
+        updatedAt: "2026-12-02",
         excerpt:
-            "Conoce el zoocriadero de cocodrilos de Puerto Pizarro, qué puedes encontrar durante la visita y cómo incluirlo en tu recorrido por los manglares de Tumbes.",
+            "Conoce el zoocriadero de cocodrilos de Puerto Pizarro: qué verás, cuánto cuesta la entrada (S/ 3.50) y cómo incluirlo en tu recorrido por los manglares de Tumbes.",
         category: "Naturaleza",
         location: "Puerto Pizarro, Tumbes",
         readTime: "7 min",
@@ -898,20 +923,30 @@ export const blogPosts: BlogPost[] = [
                 type: "paragraph",
                 text: "El zoocriadero de cocodrilos se puede visitar durante un recorrido desde Puerto Pizarro, en Tumbes. Elige una ruta que incluya expresamente esta parada: no todos los paseos por los manglares o las islas visitan el zoocriadero.",
             },
+            { type: "heading", text: "Datos rápidos del zoocriadero" },
+            {
+                type: "list",
+                items: [
+                    "Entrada: S/ 3.50 por persona (precio referencial a diciembre de 2026).",
+                    "La entrada no está incluida en el precio de los tours: se paga aparte al ingresar.",
+                    "Se llega en bote desde el muelle turístico de Puerto Pizarro, dentro de rutas que incluyan esta parada.",
+                    "Puerto Pizarro queda a unos 20 minutos de la ciudad de Tumbes.",
+                ],
+            },
             { type: "heading", text: "Cómo organizar la visita al zoocriadero" },
             {
                 type: "list",
                 items: [
                     "Confirma el punto de encuentro en Puerto Pizarro y la salida de la embarcación.",
                     "Revisa que el itinerario incluya la visita al zoocriadero.",
-                    "Pregunta si la entrada está incluida en el precio del tour o se paga aparte.",
+                    "Ten listo el pago de la entrada (S/ 3.50 por persona), que no está incluida en el tour.",
                     "Consulta el horario de acceso para tu fecha y la duración de la parada.",
                 ],
             },
-            { type: "heading", text: "Entradas y horarios: qué confirmar antes de reservar" },
+            { type: "heading", text: "¿Cuánto cuesta la entrada al zoocriadero?" },
             {
                 type: "paragraph",
-                text: "La tarifa del bote y la entrada al zoocriadero pueden ser conceptos distintos. Antes de pagar, solicita el total para tu grupo, confirma cualquier cobro adicional y pregunta por las condiciones para niños. El horario de atención de Avis Tours no equivale al horario del zoocriadero; confirma el acceso para el día de tu visita.",
+                text: "La entrada al zoocriadero cuesta S/ 3.50 por persona y se paga aparte: no está incluida en el precio de los tours en bote. Para calcular el total de tu grupo, suma el precio del tour más la entrada de cada persona. El horario de atención de Avis Tours no equivale al horario del zoocriadero; confirma el acceso para el día de tu visita.",
             },
             {
                 type: "link",
@@ -929,7 +964,7 @@ export const blogPosts: BlogPost[] = [
             },
             {
                 type: "paragraph",
-                text: "Es un espacio dedicado a los cocodrilos que forma parte de los puntos de interés que pueden visitarse durante determinados recorridos turísticos por Puerto Pizarro. Su visita permite conocer de cerca a estos animales y añadir una experiencia diferente al tradicional paseo en bote por los manglares de Tumbes.",
+                text: "Es el centro de crianza de cocodrilos de Puerto Pizarro, conocido también como Centro de Acuicultura La Tuna Carranza. Allí se cría el cocodrilo de Tumbes (cocodrilo americano), una especie en peligro de extinción en el Perú, y forma parte de los puntos de interés que pueden visitarse durante determinados recorridos turísticos por Puerto Pizarro. Su visita permite conocer de cerca a estos animales y añadir una experiencia diferente al tradicional paseo en bote por los manglares de Tumbes.",
             },
             {
                 type: "heading",

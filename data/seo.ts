@@ -100,6 +100,8 @@ type SeoTarget = {
     intro: string
     secondaryKeyword: string
     intent: string
+    /** Title shown in Google only (the page H1 stays the same). "{price}" is replaced with the tour price. */
+    metaTitle?: string
     metaDescription?: string
 }
 
@@ -108,42 +110,48 @@ export const tourSeoTargets: Record<string, SeoTarget> = {
         intro: "Este tour completo en Puerto Pizarro es la mejor opción si quieres recorrer islas, manglares, cocodrilos y la boca del mar en una sola salida bien aprovechada.",
         secondaryKeyword: "precio tour Puerto Pizarro",
         intent: "comparar el recorrido más completo antes de reservar",
-        metaDescription: "Tour completo en Puerto Pizarro: islas, manglares, aves, cocodrilos y boca del mar. Revisa duración, precio grupal y reserva por WhatsApp.",
+        metaTitle: "Tour completo en Puerto Pizarro desde S/ {price}",
+        metaDescription: "Tour completo en Puerto Pizarro desde S/ {price} por persona: Isla del Amor, Isla de los Pájaros, manglares, cocodrilos y boca del mar (2-3 h). Reserva por WhatsApp.",
     },
 
     "solo-visita-a-la-isla": {
         intro: "Este tour a la isla en Puerto Pizarro es ideal si buscas un paseo corto, fácil de coordinar y con tiempo libre para disfrutar el entorno a tu ritmo.",
         secondaryKeyword: "paseo corto Puerto Pizarro",
         intent: "elegir una salida breve y fácil de coordinar",
-        metaDescription: "Paseo corto en bote desde Puerto Pizarro hasta la isla. Ideal para disfrutar el entorno con libertad. Consulta precio, horario y disponibilidad.",
+        metaTitle: "Paseo en bote a la Isla del Amor desde S/ {price}",
+        metaDescription: "Paseo en bote desde Puerto Pizarro a la Isla del Amor desde S/ {price} por persona. Salida corta, regreso coordinado y horario según la marea. Consulta por WhatsApp.",
     },
 
     "isla-pajaros-manglares": {
         intro: "Este tour a la isla del Amor y la Isla de los Pájaros en Puerto Pizarro combina navegación por manglares, observación de aves y una ruta natural muy buscada en Tumbes.",
         secondaryKeyword: "tour isla de los pájaros Puerto Pizarro",
         intent: "reservar una ruta natural con aves y manglar",
-        metaDescription: "Tour a la isla del Amor y la Isla de los Pájaros en Tumbes desde Puerto Pizarro. Navega entre manglares, observa aves y consulta precios y horarios según la marea.",
+        metaTitle: "Tour Isla de los Pájaros y manglares desde S/ {price}",
+        metaDescription: "Tour a la Isla de los Pájaros, Isla del Amor y manglares de Tumbes desde S/ {price} por persona. Observa aves desde el bote con guía local. Reserva por WhatsApp.",
     },
 
     "islas-manglares-cocodrilos": {
         intro: "Este tour a la isla del Amor, los manglares y los cocodrilos en Puerto Pizarro es ideal si quieres una ruta variada con naturaleza, fauna y paseo en lancha.",
         secondaryKeyword: "tour cocodrilos Puerto Pizarro",
         intent: "evaluar una ruta variada con fauna y esteros",
-        metaDescription: "Tour a la isla del Amor, manglares y cocodrilos en Puerto Pizarro. Recorre los esteros, visita el zoocriadero y revisa duración y precio por grupo.",
+        metaTitle: "Tour Isla del Amor, manglares y cocodrilos desde S/ {price}",
+        metaDescription: "Tour en Puerto Pizarro desde S/ {price} por persona: Isla del Amor, manglares y zoocriadero de cocodrilos en unas 2 horas. Revisa la ruta y reserva por WhatsApp.",
     },
 
     "pajaros-y-manglares": {
         intro: "Este tour de pájaros y manglares en Puerto Pizarro es una opción corta y tranquila para observar aves y conocer el ecosistema del manglar sin dedicar muchas horas.",
         secondaryKeyword: "manglares de Tumbes tour",
         intent: "encontrar un paseo tranquilo centrado en naturaleza",
-        metaDescription: "Tour por los manglares de Tumbes desde Puerto Pizarro para observar aves y navegar entre canales. Revisa duración, precio y horarios disponibles.",
+        metaTitle: "Tour manglares de Tumbes y aves desde S/ {price}",
+        metaDescription: "Tour corto por los manglares de Tumbes desde S/ {price} por persona: 1 hora en bote desde Puerto Pizarro observando aves. Horario según la marea. Reserva por WhatsApp.",
     },
 
     "manglares-y-cocodrilos": {
         intro: "Este tour de manglares y cocodrilos en Puerto Pizarro es perfecto si quieres una primera experiencia con navegación por esteros y visita al zoocriadero.",
         secondaryKeyword: "tour manglares Tumbes con cocodrilos",
         intent: "escoger un tour con manglares y fauna local",
-        metaDescription: "Tour manglares y cocodrilos Tumbes desde Puerto Pizarro con paseo en bote y visita al zoocriadero. Consulta precio y reserva por WhatsApp.",
+        metaTitle: "Tour manglares y cocodrilos Tumbes desde S/ {price}",
+        metaDescription: "Tour de manglares y cocodrilos en Tumbes desde S/ {price} por persona: 1 hora en bote desde Puerto Pizarro con visita al zoocriadero. Reserva por WhatsApp.",
     },
 }
 
@@ -152,13 +160,15 @@ export const blogSeoTargets: Record<string, SeoTarget> = {
         intro: "La Isla del Amor se visita en bote desde Puerto Pizarro, en Tumbes. Compara una visita a la isla con una ruta de aves y manglares, y coordina el regreso antes de salir.",
         secondaryKeyword: "cómo llegar a la Isla del Amor",
         intent: "organizar una visita a la Isla del Amor desde Puerto Pizarro",
-        metaDescription: "Isla del Amor en Tumbes: dónde queda, cómo llegar en bote desde Puerto Pizarro, qué hacer y cómo elegir un tour con regreso coordinado.",
+        metaTitle: "Isla del Amor, Tumbes: dónde queda y cómo llegar en bote",
+        metaDescription: "La Isla del Amor está en la bahía de Puerto Pizarro, Tumbes, y se llega en bote. Cómo ir, qué hacer en la isla y cómo coordinar el regreso antes de salir.",
     },
     "mareas-en-puerto-pizarro": {
         intro: "Si estás revisando las mareas en Puerto Pizarro, esta guía te ayuda a entender cuál es la mejor hora para visitar los manglares de Tumbes y aprovechar mejor tu tour.",
         secondaryKeyword: "mejor hora para visitar los manglares de Tumbes",
         intent: "entender cuándo conviene salir según la marea",
-        metaDescription: "Mareas en Puerto Pizarro: descubre cómo cambia el nivel del agua, cuál es el mejor horario y cómo organizar tu tour por los manglares de Tumbes.",
+        metaTitle: "Mareas en Puerto Pizarro: mejor hora para ir a los manglares",
+        metaDescription: "¿Marea alta o baja? Así cambian los manglares de Puerto Pizarro según la marea, cuál es la mejor hora para salir en bote y cómo elegir el horario de tu tour.",
     },
 
     "ruta-completa-islas-manglares-cocodrilos": {
@@ -179,21 +189,24 @@ export const blogSeoTargets: Record<string, SeoTarget> = {
         intro: "Si quieres visitar el zoocriadero de cocodrilos de Puerto Pizarro, esta guía explica qué ver y cómo incluirlo en un recorrido por los manglares de Tumbes.",
         secondaryKeyword: "tour cocodrilos Puerto Pizarro",
         intent: "organizar una visita al zoocriadero y los manglares",
-        metaDescription: "Visita el zoocriadero de cocodrilos desde Puerto Pizarro: cómo organizar el paseo y qué confirmar sobre entradas, horarios e inclusiones del tour.",
+        metaTitle: "Zoocriadero de cocodrilos de Puerto Pizarro: cómo visitarlo",
+        metaDescription: "Zoocriadero de cocodrilos de Puerto Pizarro: entrada S/ 3.50 por persona (no incluida en los tours), qué verás y cómo llegar en bote por los manglares de Tumbes.",
     },
 
     "manglares-de-puerto-pizarro": {
         intro: "Esta guía reúne lo que necesitas saber para visitar los manglares de Puerto Pizarro: qué ver, cómo recorrerlos y cómo elegir un tour en Tumbes.",
         secondaryKeyword: "tour manglares Puerto Pizarro",
         intent: "organizar una visita a los manglares de Puerto Pizarro",
-        metaDescription: "Manglares de Puerto Pizarro: qué ver, cómo visitarlos y qué considerar antes de elegir un tour por esta zona natural de Tumbes.",
+        metaTitle: "Manglares de Puerto Pizarro: qué ver y cómo visitarlos",
+        metaDescription: "Guía de los manglares de Puerto Pizarro en Tumbes: islas, aves, cocodrilos y canales. Qué ver, cuánto dura el recorrido en bote y qué tour elegir.",
     },
 
     "como-llegar-a-puerto-pizarro-desde-tumbes": {
-        intro: "¿Dónde queda Puerto Pizarro? Está cerca de la ciudad de Tumbes, en el norte del Perú. Esta guía explica cómo llegar desde Tumbes o el aeropuerto y ubicar el muelle turístico.",
+        intro: "¿Dónde queda Puerto Pizarro? A unos 20 minutos de la ciudad de Tumbes y a 10 minutos del aeropuerto, en el norte del Perú. Esta guía explica cómo llegar desde Tumbes o el aeropuerto y ubicar el muelle turístico.",
         secondaryKeyword: "dónde queda Puerto Pizarro",
         intent: "ubicar Puerto Pizarro y organizar cómo llegar",
-        metaDescription: "¿Dónde queda Puerto Pizarro? Está cerca de Tumbes, en el norte del Perú. Conoce cómo llegar desde Tumbes o el aeropuerto y ubicar el muelle turístico.",
+        metaTitle: "Puerto Pizarro, Tumbes: dónde queda y cómo llegar",
+        metaDescription: "Puerto Pizarro queda a 20 minutos de Tumbes y a 10 del aeropuerto. Cómo llegar en colectivo (S/ 5) o taxi, dónde está el muelle turístico y qué hacer allí.",
     },
 
     "que-llevar-a-un-tour-por-los-manglares-de-puerto-pizarro": {
@@ -441,6 +454,7 @@ export function getTourSeoTarget(tour: Tour) {
         primaryKeyword: getPrimaryTourKeyword(tour),
         secondaryKeyword: target?.secondaryKeyword ?? tour.location,
         intent: target?.intent ?? "resolver si este tour encaja con tu visita",
+        metaTitle: target?.metaTitle,
         metaDescription: target?.metaDescription,
     }
 }
@@ -453,14 +467,25 @@ export function getBlogSeoTarget(post: BlogPost) {
         primaryKeyword: getPrimaryBlogKeyword(post),
         secondaryKeyword: target?.secondaryKeyword ?? post.category,
         intent: target?.intent ?? "resolver una duda útil antes de viajar",
+        metaTitle: target?.metaTitle,
         metaDescription: target?.metaDescription,
     }
+}
+
+function withTourPrice(text: string, tour: Tour) {
+    return text.replaceAll("{price}", String(tour.price))
+}
+
+export function getTourMetaTitle(tour: Tour) {
+    const seoTarget = getTourSeoTarget(tour)
+
+    return seoTarget.metaTitle ? withTourPrice(seoTarget.metaTitle, tour) : seoTarget.primaryKeyword
 }
 
 export function getTourMetaDescription(tour: Tour) {
     const seoTarget = getTourSeoTarget(tour)
 
-    return seoTarget.metaDescription
+    return (seoTarget.metaDescription && withTourPrice(seoTarget.metaDescription, tour))
         ?? `${tour.description} Revisa ruta, duración, precio y reserva por WhatsApp en Puerto Pizarro.`
 }
 

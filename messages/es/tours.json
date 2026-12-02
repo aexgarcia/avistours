@@ -24,6 +24,7 @@
     "galleryDescription": "Imágenes referenciales de la experiencia: navegación, manglares, islas y paisajes del estero de Puerto Pizarro.",
     "itinerary": "Itinerario sugerido",
     "includes": "Incluye",
+    "notIncluded": "No incluye",
     "recommendations": "Recomendaciones para disfrutar mejor"
   },
   "TourPricing": {
@@ -48,7 +49,7 @@
   "Packages": {
     "badge": "Tours Avis Tours",
     "title": "Tours en Puerto Pizarro con precios, rutas y guía local",
-    "description": "Encuentra paseos en bote por manglares, islas, aves, cocodrilos y boca del mar. Compara tours, revisa detalles y elige la salida que mejor se adapta a tu tiempo y presupuesto.",
+    "description": "Paseos en bote desde el muelle turístico de Puerto Pizarro, a 20 minutos de Tumbes: manglares, islas, aves, cocodrilos y boca del mar. Compara rutas y precios, y elige la salida que mejor se adapta a tu tiempo y presupuesto.",
     "searchPlaceholder": "Busca por manglares, cocodrilos, marea o Isla de los Pájaros",
     "searchResults": "Resultados de búsqueda",
     "availableTours": "Tours disponibles",

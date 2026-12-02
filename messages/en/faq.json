@@ -7,8 +7,10 @@
       { "question": "How do I book a Puerto Pizarro trip?", "answer": "You can book on WhatsApp or through the operator page. Send your preferred date, number of travellers and the tour you are interested in so we can confirm availability and the tide." }
     ],
     "packages": [
-      { "question": "How much does a Puerto Pizarro mangrove tour cost?", "answer": "The price varies by route and number of travellers. Tours show the base price and, where relevant, the per-person calculation for groups of up to 10 travellers." },
+      { "question": "How much does a Puerto Pizarro mangrove tour cost?", "answer": "It depends on the route: from PEN {minPrice} per person (transfer to Isla del Amor) to PEN {maxPrice} per person on the complete tour. Each tour shows the per-person price and the rate for groups of up to 10 travellers." },
+      { "question": "Where do Puerto Pizarro tours depart from?", "answer": "All tours depart from the Puerto Pizarro tourist pier, about 20 minutes from Tumbes city (shared minibus PEN 5) and 10 minutes from the airport. If you are in Tumbes you do not need a full-day trip from Máncora: come to the pier and go out by boat, depending on the tide." },
       { "question": "What is the difference between the complete tour and shorter trips?", "answer": "The complete tour covers more stops, such as islands, mangroves, crocodiles and the mouth of the sea. Shorter trips focus on a particular combination, such as Bird Island and the mangroves." },
+      { "question": "What is not included in the tours?", "answer": "Entry to the crocodile breeding centre (PEN 3.50 per person) is not included and is paid on site. Personal expenses are not included either." },
       { "question": "Are Puerto Pizarro tours suitable for families?", "answer": "Yes. Many routes are ideal for families, couples and small groups. The best option depends on available time, travellers’ ages and the experience they are looking for." },
       { "question": "Can I book a tour on WhatsApp?", "answer": "Yes. Every Avis Tours route has a quick WhatsApp option to ask about availability, schedules, the tide and meeting-point coordination." }
     ],

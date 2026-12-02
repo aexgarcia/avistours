@@ -1,6 +1,6 @@
 export const companyProfile = {
     brandName: "Avis Tours",
-    legalName: "Avis Tours Operador Turístico E.I.R.L.",
+    legalName: "Empresa de Transporte Acuático Avis Tours S.A.C.",
     tradeName: "Avis Tours",
     ruc: "20605149082",
     phone: "+51 959 828 235",

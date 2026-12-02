@@ -67,6 +67,7 @@
       "Paradas interpretativas",
       "Coordinación según marea"
     ],
+    "notIncluded": ["Entrada al zoocriadero (S/ 3.50 por persona)"],
     "recommendations": [
       "Llevar bloqueador",
       "Usar gorra o sombrero",
@@ -271,6 +272,7 @@
       "Paradas interpretativas",
       "Coordinación según marea"
     ],
+    "notIncluded": ["Entrada al zoocriadero (S/ 3.50 por persona)"],
     "recommendations": [
       "Llevar repelente",
       "Usar calzado cómodo",
@@ -307,13 +309,7 @@
     "reviews": 3,
     "duration": "1 hora",
     "description": "Una salida accesible para observar aves y navegar por los canales de manglar de Puerto Pizarro.",
-    "features": [
-      "Isla del Amor",
-      "Isla de los Pájaros",
-      "Manglares",
-      "Zoocriadero de cocodrilos",
-      "Boca del mar"
-    ],
+    "features": ["Isla del Amor", "Isla de los Pájaros", "Manglares"],
     "featureIcons": {
       "Isla de los Pájaros": "bird",
       "Manglares": "mangrove"
@@ -399,6 +395,7 @@
       "Parada en zoocriadero",
       "Coordinación según marea"
     ],
+    "notIncluded": ["Entrada al zoocriadero (S/ 3.50 por persona)"],
     "recommendations": [
       "Llevar repelente",
       "Usar ropa ligera",

@@ -11,6 +11,7 @@ type TourTranslation = Pick<
   | "activities"
   | "activityIcons"
   | "includes"
+  | "notIncluded"
   | "recommendations"
   | "itinerary"
 >
@@ -53,6 +54,7 @@ export const englishTourTranslations: TourTranslations = {
       "Water recreation": "kayak",
     },
     includes: ["Life jacket", "Tour boat", "Local guide", "Interpretive stops", "Tide-based scheduling"],
+    notIncluded: ["Crocodile breeding centre entry (PEN 3.50 per person)"],
     recommendations: [
       "Bring sunscreen",
       "Wear a cap or hat",
@@ -151,6 +153,7 @@ export const englishTourTranslations: TourTranslations = {
       "Water recreation": "kayak",
     },
     includes: ["Life jacket", "Tour boat", "Local guide", "Interpretive stops", "Tide-based scheduling"],
+    notIncluded: ["Crocodile breeding centre entry (PEN 3.50 per person)"],
     recommendations: ["Bring insect repellent", "Wear comfortable shoes", "Confirm departure according to the tide"],
     itinerary: [
       "Departure from Puerto Pizarro tourist pier",
@@ -165,7 +168,7 @@ export const englishTourTranslations: TourTranslations = {
     duration: "1 hour",
     description:
       "An accessible outing to watch birds and cruise through Puerto Pizarro's mangrove channels.",
-    features: ["Love Island", "Bird Island", "Mangroves", "Crocodile breeding centre", "Mouth of the sea"],
+    features: ["Love Island", "Bird Island", "Mangroves"],
     featureIcons: {
       "Bird Island": "bird",
       Mangroves: "mangrove",
@@ -204,6 +207,7 @@ export const englishTourTranslations: TourTranslations = {
       "Photo stops": "camera",
     },
     includes: ["Life jacket", "Interpretive stops", "Local guide", "Breeding centre stop", "Tide-based scheduling"],
+    notIncluded: ["Crocodile breeding centre entry (PEN 3.50 per person)"],
     recommendations: ["Bring insect repellent", "Wear light clothing", "Follow your guide's instructions", "Check tide conditions"],
     itinerary: [
       "Departure from the tourist pier",

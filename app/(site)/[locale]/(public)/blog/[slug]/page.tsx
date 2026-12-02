@@ -173,7 +173,7 @@ export async function generateMetadata({ params }: BlogDetailPageProps): Promise
         }
     }
 
-    const metaTitle = post.title
+    const metaTitle = (!isEnglish && getBlogSeoTarget(post).metaTitle) || post.title
     const metaDescription = isEnglish ? post.excerpt : getBlogMetaDescription(post)
     const socialTitle = `${metaTitle} | ${brandName}`
     const canonical = getLocalizedPath(activeLocale, "/blog/[slug]", { slug: post.slug })
