@@ -3,6 +3,8 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ArrowLeft, ArrowRight, CalendarDays, CheckCircle2, Clock, MapPin, MessageCircle, Quote, ShipWheel, UserRound } from "lucide-react"
 import { getTranslations } from "next-intl/server"
+import { Suspense } from "react"
+import BlogTideChart from "@/components/blog/BlogTideChart"
 import JsonLd from "@/components/seo/JsonLd"
 import WhatsAppLink from "@/components/whatsapp/WhatsAppLink"
 import { companyProfile } from "@/data/company"
@@ -71,7 +73,15 @@ function TourShowcaseCard({
     )
 }
 
-function renderContentBlock(block: BlogContentBlock, index: number) {
+function renderContentBlock(block: BlogContentBlock, index: number, locale: string) {
+    if (block.type === "tides") {
+        return (
+            <Suspense key={`${block.type}-${index}`} fallback={null}>
+                <BlogTideChart locale={locale} />
+            </Suspense>
+        )
+    }
+
     if (block.type === "link") {
         const className = "mb-5 block text-[15px] font-semibold text-green-700 underline decoration-green-200 underline-offset-4 hover:text-green-800"
         if (block.href.startsWith("https://")) {
@@ -387,7 +397,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                                         <time dateTime={post.updatedAt}>{post.updatedAt.split("-").reverse().join("/")}</time>
                                     </p>
                                 )}
-                                {post.body.map(renderContentBlock)}
+                                {post.body.map((block, index) => renderContentBlock(block, index, locale))}
 
                                 <section className="mt-10 rounded-xl border border-slate-200 bg-white p-6 shadow-sm hidden lg:block">
                                     <div className="flex items-center gap-2 text-green-600">

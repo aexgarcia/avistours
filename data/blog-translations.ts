@@ -119,6 +119,7 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
         location: "Puerto Pizarro, Tumbes",
         readTime: "7 min read",
         date: "7 Apr 2026",
+        updatedAt: "2026-12-02",
         author: "Avis Tours team",
         highlights: [
             "Tides influence how boats travel through the mangroves",
@@ -169,6 +170,15 @@ export const englishBlogTranslations: Partial<Record<string, BlogPostTranslation
                 type: "paragraph",
                 text: "There is no single best time for everyone. The ideal time for a Puerto Pizarro mangrove tour depends on the experience you prefer. That is why it is best to check with a local operator who can recommend a time based on that day’s tide.",
             },
+            {
+                type: "heading",
+                text: "Today's tide in Puerto Pizarro",
+            },
+            {
+                type: "paragraph",
+                text: "This chart shows the estimated sea level for today around Puerto Pizarro and updates every hour. Use it as a guide to choose your time, and confirm the departure on WhatsApp before heading to the pier.",
+            },
+            { type: "tides" },
             {
                 type: "quote",
                 text: "The best time for a Puerto Pizarro tour is not always the earliest one; it is the one that coincides with the best tide.",

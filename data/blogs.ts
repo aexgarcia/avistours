@@ -31,6 +31,10 @@ export type BlogContentBlock =
           type: "list"
           items: string[]
       }
+    | {
+          /** Gráfico con la marea estimada del día. */
+          type: "tides"
+      }
 
 export type BlogPost = {
     slug: string
@@ -173,6 +177,7 @@ export const blogPosts: BlogPost[] = [
         location: "Puerto Pizarro, Tumbes",
         readTime: "7 min",
         date: "07 Abr 2026",
+        updatedAt: "2026-12-02",
         author: "Equipo Avis Tours",
         image: "/images-optimized/galeria/galeria28.webp",
         featured: true,
@@ -225,6 +230,15 @@ export const blogPosts: BlogPost[] = [
                 type: "paragraph",
                 text: "No existe una única mejor hora universal. El mejor horario para un tour en los manglares de Puerto Pizarro depende del tipo de experiencia que prefieras. Por eso, lo más recomendable es consultar con un operador local que pueda indicarte el momento ideal según la marea del día.",
             },
+            {
+                type: "heading",
+                text: "Marea de hoy en Puerto Pizarro",
+            },
+            {
+                type: "paragraph",
+                text: "Este gráfico muestra la altura estimada del mar para hoy en la zona de Puerto Pizarro y se actualiza cada hora. Úsalo como referencia para elegir tu horario y confirma la salida por WhatsApp antes de ir al muelle.",
+            },
+            { type: "tides" },
             {
                 type: "quote",
                 text: "La mejor hora para un tour en Puerto Pizarro no siempre es la más temprana, sino la que coincide con la mejor marea.",
