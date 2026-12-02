@@ -16,6 +16,7 @@ import { Link } from "@/i18n/navigation"
 import { getTranslationLocale, resolveLocale } from "@/i18n/locales"
 import { getLocalizedPath } from "@/i18n/urls"
 import { applyTourRating, getTourRatingSummaries } from "@/services/testimonials"
+import { heroImageQuality, heroImageSizes } from "@/utils/image-sizes"
 
 type PackagesPageProps = {
     params: Promise<{ locale: string }>
@@ -147,8 +148,8 @@ export default async function PackagesPage({ params, searchParams }: PackagesPag
                     fill
                     preload
                     fetchPriority="high"
-                    sizes="100vw"
-                    quality={70}
+                    sizes={heroImageSizes}
+                    quality={heroImageQuality}
                     className="object-cover opacity-35"
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/55 to-slate-950/70" />

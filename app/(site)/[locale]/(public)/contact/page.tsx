@@ -14,6 +14,7 @@ import { brandName, contactKeywords, siteWideKeywords } from "@/data/seo"
 import { getLocalizedFaqs } from "@/data/faqs"
 import { absoluteUrl, siteConfig } from "@/data/site"
 import { getTranslationLocale, resolveLocale } from "@/i18n/locales"
+import { heroImageQuality, heroImageSizes } from "@/utils/image-sizes"
 
 const company = {
     name: "Operador Turístico Avis Tours S.A.C.",
@@ -150,7 +151,8 @@ export default async function ContactPage({
                     fill
                     preload
                     fetchPriority="high"
-                    sizes="100vw"
+                    sizes={heroImageSizes}
+                    quality={heroImageQuality}
                     className="object-cover opacity-35"
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-800/55 to-slate-950/70" />

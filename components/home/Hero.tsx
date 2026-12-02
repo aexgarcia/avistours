@@ -2,6 +2,7 @@ import Image from "next/image"
 import HeroDesktopBackground from "./HeroDesktopBackground"
 import { getTranslations } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
+import { heroImageQuality, heroImageSizes } from "@/utils/image-sizes"
 
 async function HeroStaticContent({ locale }: { locale: string }) {
     const t = await getTranslations({ locale, namespace: "Hero" })
@@ -40,8 +41,8 @@ export default function Hero({ locale }: { locale: string }) {
                     src="/images-optimized/hero/bg_inicio.webp"
                     alt="Paseo en bote por los manglares de Puerto Pizarro en Tumbes"
                     fill
-                    sizes="100vw"
-                    quality={60}
+                    sizes={heroImageSizes}
+                    quality={heroImageQuality}
                     loading="eager"
                     fetchPriority="high"
                     className="object-cover"

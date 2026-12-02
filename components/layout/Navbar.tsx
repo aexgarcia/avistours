@@ -98,7 +98,7 @@ export default function Navbar() {
                             height={64}
                             loading="eager"
                             fetchPriority="low"
-                            sizes="(min-width: 768px) 220px, 170px"
+                            sizes="(min-width: 768px) 130px, 95px"
                             className="h-auto w-[95px] drop-shadow-[0_3px_12px_rgba(0,0,0,0.28)] transition md:w-[130px]"
                         />
                     )}

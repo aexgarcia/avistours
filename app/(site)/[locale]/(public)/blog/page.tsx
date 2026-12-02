@@ -8,6 +8,7 @@ import { blogKeywords, brandName, primaryKeywords, siteWideKeywords } from "@/da
 import { absoluteUrl } from "@/data/site"
 import { getTranslationLocale, resolveLocale } from "@/i18n/locales"
 import { getLocalizedPath } from "@/i18n/urls"
+import { heroImageQuality, heroImageSizes } from "@/utils/image-sizes"
 
 export async function generateMetadata({
     params,
@@ -81,7 +82,8 @@ export default async function BlogPage({
                     fill
                     preload
                     fetchPriority="high"
-                    sizes="100vw"
+                    sizes={heroImageSizes}
+                    quality={heroImageQuality}
                     className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/55 to-slate-950/70" />

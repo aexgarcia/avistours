@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { MessageSquareText, ShieldCheck, Star } from "lucide-react"
 import { getTranslations } from "next-intl/server"
 import TestimonialFeedbackForm from "@/components/testimonials/TestimonialFeedbackForm"
+import { heroImageQuality, heroImageSizes } from "@/utils/image-sizes"
 
 export const metadata: Metadata = {
     title: "Califica tu tour",
@@ -30,7 +31,8 @@ export default async function FeedbackPage({
                     fill
                     preload
                     fetchPriority="high"
-                    sizes="100vw"
+                    sizes={heroImageSizes}
+                    quality={heroImageQuality}
                     className="object-cover opacity-35"
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/55 to-slate-950/70" />

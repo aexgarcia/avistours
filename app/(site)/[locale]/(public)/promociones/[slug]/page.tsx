@@ -17,6 +17,7 @@ import { getLocalizedPath } from "@/i18n/urls"
 import { absoluteUrl } from "@/data/site"
 import { organizationReference } from "@/data/organization-schema"
 import { getTourRatingSummaries } from "@/services/testimonials"
+import { heroImageQuality, heroImageSizes } from "@/utils/image-sizes"
 
 type PromotionDetailPageProps = {
     params: Promise<{ locale: string; slug: string }>
@@ -181,7 +182,8 @@ export default async function PromotionDetailPage({ params }: PromotionDetailPag
                     fill
                     preload
                     fetchPriority="high"
-                    sizes="100vw"
+                    sizes={heroImageSizes}
+                    quality={heroImageQuality}
                     className="object-cover"
                 />
                 <div className="absolute inset-0 bg-slate-950/70" />

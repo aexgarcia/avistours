@@ -17,6 +17,7 @@ import { organizationReference } from "@/data/organization-schema"
 import { getBlogPublicationDate } from "@/data/blog-dates"
 import { appLocales, getTranslationLocale, resolveLocale } from "@/i18n/locales"
 import { getLocalizedPath } from "@/i18n/urls"
+import { heroImageQuality, heroImageSizes } from "@/utils/image-sizes"
 
 type BlogDetailPageProps = {
     params: Promise<{ locale: string; slug: string }>
@@ -309,7 +310,8 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                     fill
                     preload
                     fetchPriority="high"
-                    sizes="100vw"
+                    sizes={heroImageSizes}
+                    quality={heroImageQuality}
                     className="object-cover"
                 />
                 <div className="absolute inset-0 bg-slate-950/70" />
